@@ -183,7 +183,7 @@
       "videos": [],
       "hasRec": false,
       "activeSeries": false,
-      "contentReviewed": "2026-11-26"
+      "contentReviewed": "2026-12-01"
     },
     {
       "acronym": "SIGUL",
@@ -725,7 +725,7 @@
       ],
       "hasRec": true,
       "activeSeries": true,
-      "contentReviewed": "2026-11-26"
+      "contentReviewed": "2026-12-01"
     },
     {
       "acronym": "SIGML",
@@ -1121,7 +1121,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-11-26"
+      "contentReviewed": "2026-12-01"
     },
     {
       "acronym": "SIG-SPSC",
@@ -1658,8 +1658,8 @@
           "type": "workshop",
           "cadence": "annual",
           "last": "Most recently scheduled: VII edition, 27 Oct 2026, Museo Nazionale Scienza e Tecnologia, Milan",
-          "url": "https://www.aisv.it/categorie/notizie/eventi",
-          "reviewed": "2026-10-28"
+          "url": "https://www.aisv.it/categorie/notizie/eventi/vii-edizione-della-giornata-di-studio-dedicata-alle-fonti-e-agli-archivi-orali",
+          "reviewed": "2026-12-01"
         },
         {
           "name": "Premio Franco Ferrero (best student/PhD paper award)",
