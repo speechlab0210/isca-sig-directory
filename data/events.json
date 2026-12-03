@@ -68,13 +68,13 @@
   {
     "start": "2026-10-21",
     "end": null,
-    "displayDate": "21 Oct 2026 (scheduled; occurrence unconfirmed)",
+    "displayDate": "21 Oct 2026 (listed under Past webinars)",
     "title": "Acoustic Interference — Yanyun Wang",
     "sig": "SIG-SPSC",
     "url": "https://www.spsc-sig.org/webinar",
-    "details": "The organizer’s page checked by AI 5 Nov 2026 lists Yanyun Wang for 21 Oct 2026, but still places the session under Upcoming webinars with a registration link. This confirms the listed schedule, not whether it took place; no recording or cancellation is confirmed.",
-    "verified": false,
-    "reviewed": "2026-11-05"
+    "details": "The organizer’s page checked by AI 4 Dec 2026 lists Yanyun Wang’s 21 Oct 2026 session under Past webinars. Its entry retains registration and paper links; no recording link is provided.",
+    "verified": true,
+    "reviewed": "2026-12-04"
   },
   {
     "start": "2026-10-21",
@@ -396,15 +396,15 @@
     "reviewed": "2026-11-06"
   },
   {
-    "start": "2026-12-08",
+    "start": "2026-12-15",
     "end": null,
-    "displayDate": "8 Dec 2026",
+    "displayDate": "15 Dec 2026",
     "title": "AISV 2027 — author attendance confirmation deadline",
     "sig": "AISV",
     "url": "https://sites.google.com/view/aisv2027/iscrizioni-e-scadenze-registration-and-important-dates",
-    "details": "Authors are asked to confirm attendance by 8 Dec 2026. The listed proposal-selection date was 20 Nov 2026; the conference takes place 24–26 Feb 2027 at the University of Macerata. No cutoff time or time zone is specified.",
+    "details": "Authors are asked to confirm attendance by 15 Dec 2026, extended from 8 Dec. The listed proposal-selection date was 20 Nov 2026; the conference takes place 24–26 Feb 2027 at the University of Macerata. No cutoff time or time zone is specified.",
     "verified": true,
-    "reviewed": "2026-11-21"
+    "reviewed": "2026-12-04"
   },
   {
     "start": "2027-02-21",

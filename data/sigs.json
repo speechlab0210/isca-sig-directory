@@ -504,7 +504,7 @@
       ],
       "hasRec": true,
       "activeSeries": true,
-      "contentReviewed": "2026-11-29"
+      "contentReviewed": "2026-12-04"
     },
     {
       "acronym": "SIGdial",
@@ -962,7 +962,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-11-29"
+      "contentReviewed": "2026-12-04"
     },
     {
       "acronym": "SIG-CHILD",
@@ -1135,9 +1135,9 @@
           "name": "SPSC Webinar & Café Sessions (webinar series; one Café journal-club session listed, Aug 2020)",
           "type": "webinar-series",
           "cadence": "webinar announced as once a month (first Monday preferred, flexible); Café journal club announced as monthly but only one session listed (27 Aug 2020)",
-          "last": "Checked by AI 5 Nov 2026: the web index lists 2026 talks and places Pierre Fernandez’s 7 Oct webinar under Past webinars with a recording link. Yanyun Wang’s 21 Oct listing remains under Upcoming webinars; occurrence is unconfirmed. No future session is confirmed.",
+          "last": "Checked by AI 4 Dec 2026: the organizer’s web index lists Yanyun Wang’s 21 Oct 2026 webinar under Past webinars. No recording link is provided for that entry. Pierre Fernandez’s 7 Oct webinar retains its recording link; no future session is listed.",
           "url": "https://www.spsc-sig.org/webinar",
-          "reviewed": "2026-11-05"
+          "reviewed": "2026-12-04"
         },
         {
           "name": "SPSC Symposium (ISCA Symposium on Security and Privacy in Speech Communication)",
@@ -1216,8 +1216,8 @@
           "pageUrl": "https://www.spsc-sig.org/webinar",
           "recUrl": "https://www.youtube.com/@SPSCWebinar",
           "platform": "YouTube (2025-2026 talks) + EURECOM mediaserver / Nudgis (2020-2025 talks)",
-          "notes": "On 5 Nov 2026, the web index again lists 2026 webinars and links Pierre Fernandez’s 7 Oct recording. Yanyun Wang is listed for 21 Oct under the stale Upcoming webinars heading; this does not confirm delivery or cancellation.",
-          "reviewed": "2026-11-05"
+          "notes": "The web index now lists Yanyun Wang’s 21 Oct 2026 webinar under Past webinars, with registration and paper links but no recording link. Pierre Fernandez’s 7 Oct recording remains available in the index.",
+          "reviewed": "2026-12-04"
         },
         {
           "name": "SPSC Café (journal club)",
@@ -1234,8 +1234,8 @@
           "title": "SPSC Webinar & Café Sessions — historical web index",
           "url": "https://www.spsc-sig.org/webinar",
           "kind": "video-page",
-          "what": "The web index checked by AI on 5 Nov 2026 includes 2026 webinars, with links to YouTube and historical EURECOM recordings and slides. Pierre Fernandez’s 7 Oct 2026 webinar is listed under Past webinars with its recording; Yanyun Wang’s 21 Oct entry remains under Upcoming webinars despite the passed date.",
-          "reviewed": "2026-11-05"
+          "what": "The web index checked by AI on 4 Dec 2026 includes 2026 webinars, with links to YouTube and historical EURECOM recordings and slides. Yanyun Wang’s 21 Oct entry is now under Past webinars but has no recording link; Pierre Fernandez’s 7 Oct webinar retains its recording link.",
+          "reviewed": "2026-12-04"
         },
         {
           "title": "Guangzhi Sun and Xuenan Xu — safety and privacy in audio LLMs; holistic speech anti-spoofing (SPSC webinar, 20 Aug 2026)",
@@ -1504,7 +1504,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-11-29"
+      "contentReviewed": "2026-12-04"
     },
     {
       "acronym": "AFCP",
@@ -1932,7 +1932,7 @@
       "videos": [],
       "hasRec": false,
       "activeSeries": false,
-      "contentReviewed": "2026-11-29"
+      "contentReviewed": "2026-12-04"
     }
   ]
 }
