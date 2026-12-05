@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+  "checkedAt": "2026-12-05T23:32:53.948420+00:00",
   "sources": [
     {
       "url": "http://www.slpat.org/",
       "groups": [
         "SLPAT"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "unavailable",
       "error": "gaierror",
       "changed": false
@@ -16,7 +16,7 @@
       "groups": [
         "SIGdial"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "f71a058891ddf6c8d69c304ae4b1cbc59f2bb867cb17f843c6a4889ae29c9327",
@@ -27,7 +27,7 @@
       "groups": [
         "SIG-HIST"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "7f4cc6eb36727fb2e10b28b5ce66bd7934efa83d607cee583dc404252b33377a",
@@ -38,7 +38,7 @@
       "groups": [
         "SIG-HIST"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "fa1d1b1d679041ceb26bcff5fc197016b398aea419031942ac06799b7602a89d",
@@ -49,10 +49,10 @@
       "groups": [
         "SIG-IL"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
-      "sha256": "2c14094cbdd3bebf97b59c3191334df717416e26fa1bdbea1662262b7f945a6c",
+      "sha256": "69ddf1c146b9216ba1ee149d6efe75d1401d60fed63c220079c8b84f526fdffa",
       "changed": true
     },
     {
@@ -60,10 +60,10 @@
       "groups": [
         "SIGUL"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
-      "sha256": "1d2e7561f65c2942a7340a47b81c6a6b1387f345e080257b2834e81ef9d95c42",
+      "sha256": "8b4a56c049b3224d1c6c560e94649e76946e31f5018211363ca09a1d7563e06f",
       "changed": true
     },
     {
@@ -71,10 +71,10 @@
       "groups": [
         "SLPAT"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
-      "sha256": "fd2e3d22440b48d6a6fe612d2c985cfec8567091398f5a49633f81fb4988aa1a",
+      "sha256": "bb76241d152bfc3b198329363dd9b4c0dfb4a3e48c31b3b7c0b7d1b9a711f3be",
       "changed": true
     },
     {
@@ -82,7 +82,7 @@
       "groups": [
         "AVISA"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "b8ae4b069246145fc6d1eb6e0fbb548241a2e14339044e1cc39c894e2a8d7b92",
@@ -93,7 +93,7 @@
       "groups": [
         "SIG-RoSP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "85619d2ef0d631bbf2670ba52fbeaf7d1acb5b27634851f3af3a67db46dfc6d0",
@@ -104,18 +104,18 @@
       "groups": [
         "SLPAT"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "f16556baf2386b6562cb24835b17cb18ff293a4c26ae3474ce0a207fb35c6789",
-      "changed": true
+      "changed": false
     },
     {
       "url": "https://conference-spbu.ru/en/conference/57/",
       "groups": [
         "SIGRU"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "628236b60b9a653fd4bc0e0a944b921e28cad27a8b71e09cbb0902abef206111",
@@ -126,7 +126,7 @@
       "groups": [
         "SIGRU"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "6c28b3c4f221029cadf8ac67f2b1f39b2d6aa126143ba3129177acf47b261ae5",
@@ -137,7 +137,7 @@
       "groups": [
         "SIG-SPSC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "unavailable",
       "error": "URLError",
       "changed": false
@@ -147,7 +147,7 @@
       "groups": [
         "SIGdial"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "d3265e9ec6603d148b80bb741979d204c8e753a7920c5dc8b5a51d6e60ec6201",
@@ -158,7 +158,7 @@
       "groups": [
         "SIGML"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "fcd80a93a40a38369466f21e6e2c0de0e192950df38b7ab8762b4c170e5da73c",
@@ -169,7 +169,7 @@
       "groups": [
         "SIGML"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "d9175faa38b1735d53476963bcb359334a27b49c3886ec7a683da4dfef491280",
@@ -180,7 +180,7 @@
       "groups": [
         "SIGML"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "8ef5d977f548e7f6f90108ae2d02fcddbe037f586118510abe5ce60b9fe71515",
@@ -191,7 +191,7 @@
       "groups": [
         "SIG-IL"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "7903ba5a109bb09f001430a87060ffc14f31fae5cfba686d965c006d2bfce079",
@@ -202,7 +202,7 @@
       "groups": [
         "SIG-IL"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "69fb620c6f56f2e6e4b47e3807ebefe4ba8f6aa8128f9ac68146f31d075c97a8",
@@ -213,7 +213,7 @@
       "groups": [
         "SIG-IL"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "664b0a3f2002172d2405e5920f8bb574de432aedb77401888be9b64fed630caa",
@@ -224,7 +224,7 @@
       "groups": [
         "SIG-IL"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "247dbff42ac25349a12114f63c46ff0ec406517680de038cb41999f1d3103c81",
@@ -235,18 +235,18 @@
       "groups": [
         "ISCA resources"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
-      "status": "retrieved",
-      "httpStatus": 200,
-      "sha256": "0f13acc73f8d528c7a4ba799a7cf86a95f0d6e8a3755b088d6ed7f6e532280a8",
-      "changed": false
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
+      "status": "unavailable",
+      "error": "URLError",
+      "changed": false,
+      "lastSuccessfulHash": "0f13acc73f8d528c7a4ba799a7cf86a95f0d6e8a3755b088d6ed7f6e532280a8"
     },
     {
       "url": "https://isca-sig-rosp.github.io/ISCA-SIG-RoSP/",
       "groups": [
         "SIG-RoSP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "1b8717ec48e636a3ddc1156d89345eea3008e01cbceb8d90d2218acc314576a9",
@@ -257,7 +257,7 @@
       "groups": [
         "SIG-RoSP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "d3811c919e20bf0994dad9522a602766dedb4bbb1af05e32b8fbde6edd61502b",
@@ -268,7 +268,7 @@
       "groups": [
         "AFCP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "ea13afa90c3f7794422b5230d94fbc426442ae81ac19a64bd32313bb5b3c402f",
@@ -279,7 +279,7 @@
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "88c3327d16aa13099b07868a902f2f2884e1bf3acb095909acf5a7e3d63bd404",
@@ -290,7 +290,7 @@
       "groups": [
         "AVISA"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "d82cdbb982a69a50605c766265632d5b813e399591f1d3010f2a2cd97c070ac6",
@@ -301,7 +301,7 @@
       "groups": [
         "SIG-CHILD"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "2afc898d12df8ad7ce7ee1bf7d600bf7870e847b2c79f398b60c2c221365b0ca",
@@ -312,7 +312,7 @@
       "groups": [
         "SIG-CSLP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "60a5aa5bbbe4fb78f7a88bcf8dd7909c7a7690305fb7359404f6a25ce9ff0844",
@@ -323,7 +323,7 @@
       "groups": [
         "SIGdial"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "a0fb1a6fd05a1dfef315d02c7ffcbd59e8dbce94ae3b52cdcca5f588aecafb9d",
@@ -334,7 +334,7 @@
       "groups": [
         "AVISA"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "3bd1c88ab17c29e056d2e8ab3bfd1f8b789cb78c8fdca2ab8e784b34329b269f",
@@ -345,7 +345,7 @@
       "groups": [
         "SIG-IL"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "40be9be14114219fcde734f752ab556bc050ea2b921a054592fe9abfca4a1849",
@@ -356,7 +356,7 @@
       "groups": [
         "SIG-ILSP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "2e59214416d0be1fc9fc08778fdac72acb538802ea432c6f25da0f63eb65ab76",
@@ -367,7 +367,7 @@
       "groups": [
         "SIGML"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "9aaeac4352a7aed55e1b27965434b154ebfe80276cdd6f300957fbc7f4d66a2a",
@@ -378,7 +378,7 @@
       "groups": [
         "SIG-RoSP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "6c1e422cfbbcd9b9dab03d8a81eb221fd18b58bfd99417e3a2ea01fd39811bde",
@@ -389,7 +389,7 @@
       "groups": [
         "SIGRU"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "53af6bd6806151f12ce23ef25afa2e1d64c95e4c5ca6fc25a6282cb2af0ba081",
@@ -400,7 +400,7 @@
       "groups": [
         "SIG-SPSC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "5b0e388090d7bb8116b0614b001f21cc8fc048dcc960358d1fd68c14828da150",
@@ -411,7 +411,7 @@
       "groups": [
         "SpLC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "a8276813124bd705eac4bf5879939458ebf80eac271dea544dc069e093f4ea01",
@@ -424,7 +424,7 @@
         "SIG-IL",
         "SIG-ILSP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "b93f83ca14ca90333f581cd8fab27cbd8ec4cf2597a8fa28890a53e1660b8e7f",
@@ -435,7 +435,7 @@
       "groups": [
         "SProSIG"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "928adb782d2e76ee29bfbcb574c47653bdff95145d7277c0697d8f4ee71e0c19",
@@ -446,7 +446,7 @@
       "groups": [
         "SynSIG"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "a32b2e7338436122f44ccd4d1117843f275fd001493afa89cf935fb8d94a7795",
@@ -457,7 +457,7 @@
       "groups": [
         "SLPAT"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "194761dfa5653c9207d38003084dbf7833673df4dce6dede20aebc15139d8e9e",
@@ -468,7 +468,7 @@
       "groups": [
         "SLaTE"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "e340fb24479a166c8ea5537824240ed35c534928bfc4a18d83a3bd724cf2b449",
@@ -479,7 +479,7 @@
       "groups": [
         "SIG-SLT"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "edd2ef0866c7e428df02da9ecf58ec5add54411650e4e3418b019ac9f4de018e",
@@ -490,7 +490,7 @@
       "groups": [
         "SynSIG"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "9b782312f351074006e86fb328e57db696595c200403085d784fa9111e3267c8",
@@ -501,7 +501,7 @@
       "groups": [
         "SynSIG"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "30e770f5da766ad66818bf24ca396201231ee99fcc6f3c75063b9f8eecc8f3ad",
@@ -512,7 +512,7 @@
       "groups": [
         "SIG-HIST"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "605a1b533f546cb1e49611527449cc686fe76ef54ea33cc74ba24fdf4230dbe8",
@@ -523,7 +523,7 @@
       "groups": [
         "SIGUL"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "37448400f44552b8c9d65a55cd37627dba29838b57fa6db88129361f2e0c6b84",
@@ -534,7 +534,7 @@
       "groups": [
         "SIG-CSLP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "590fb32f3d8a001f396bf179296c2de569885c874833ab2fd0dde0b60190b3af",
@@ -545,7 +545,7 @@
       "groups": [
         "SIG-CSLP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "f93cebe2c2ca9c7b6749391b9f3297a7ab9d3143189d2119fbdf59fb3fe8d220",
@@ -556,7 +556,7 @@
       "groups": [
         "SIG-CSLP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "05c4a55fbe9414a9b2e220a39ec75971f0dd73d2bf133ac009019c99511b4ab2",
@@ -567,7 +567,7 @@
       "groups": [
         "SIG-CSLP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "0c9544f09a2b79f6476486795ac8de8e5769f09e5632f0615c04efb7cdbd1622",
@@ -578,7 +578,7 @@
       "groups": [
         "SIGRU"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "unavailable",
       "error": "ValueError",
       "changed": false
@@ -588,7 +588,7 @@
       "groups": [
         "SIG-SLT"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "596db31928631c6993bcb3dbae354d34321ee044ad693c8fb8b60b2d4f3fa4d6",
@@ -599,7 +599,7 @@
       "groups": [
         "SIG-SLT"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "24cf4f8d98f4ec654f68720b6d17e6450e7d9d64cbccacfa8257b3373306da10",
@@ -610,7 +610,7 @@
       "groups": [
         "SIG-SLT"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "a05c3de91d7c7607e380bf01b39ff07097261bbfc271df217df630f1a33d8a36",
@@ -621,7 +621,7 @@
       "groups": [
         "SIG-SLT"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "84ca310d4765c9479fffe8aad6c90e6d73d2e0470dadf34cb43c9040b65fe2cb",
@@ -632,7 +632,7 @@
       "groups": [
         "SIG-SLT"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "1758740e679c089cf9a23d83e5771e7309d2fdb593f421f7a7ae5b54e2183e43",
@@ -643,7 +643,7 @@
       "groups": [
         "SIG-SLT"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "65fe7c3d99ed137b945bbc37fe0c79dd7f9fe2e90dcdcc443fbc0c003f6d8e19",
@@ -654,7 +654,7 @@
       "groups": [
         "SIG-SLT"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "6ff59273ea1c73b6d94c0b664a93c6288ffb0bb508e1e80884acbcb59e471c96",
@@ -665,7 +665,7 @@
       "groups": [
         "SIG-SLT"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "019fb22d507c2743e2ab73965e9683f4aeabbcf5f009a26c1f64c0a820414413",
@@ -676,7 +676,7 @@
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "ea63d6bf5dbb8c0bd26708e8d3aa086166ce8379015dd3c77c24532c03b08163",
@@ -687,7 +687,7 @@
       "groups": [
         "SProSIG"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "dd6420efd6529f2632c5387b2ff1b5ecf65860732e8ebae8069af62871c1bd50",
@@ -698,18 +698,18 @@
       "groups": [
         "SIGUL"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "ecc63dc88c98f98eadebf719a70ff3416bb653758df3a9337b87a0108d9113e7",
-      "changed": true
+      "changed": false
     },
     {
       "url": "https://list.sigdial.org/register",
       "groups": [
         "SIGdial"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "70981c4803226aad9a47487608aa82b41310268dcd1ccf0d79118ae67ad0835b",
@@ -720,7 +720,7 @@
       "groups": [
         "AFCP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "6afeed6d7e78a5eee2368c4edc63f0987a1d605e888bb51d57dde59c8c36bf00",
@@ -731,7 +731,7 @@
       "groups": [
         "SIG-SPSC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "33d7d57347bb0a7314537fbecb48511bcd6355fafe9ef60d8b6acfbed43be648",
@@ -742,7 +742,7 @@
       "groups": [
         "SpLC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "5c199411ea13f69da0643d4fd60edd2650c7bb338a8fbfb9d26eedb49e148bc3",
@@ -753,7 +753,7 @@
       "groups": [
         "SpLC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "23eb1016a9cdc6ff530f78b7fa134e584f9eb2582a6e68738025f7e4997782a2",
@@ -764,7 +764,7 @@
       "groups": [
         "SynSIG"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "2b4d686b72a98eb95bd7cadf12f08e554ba672097cc7d13754a2fec0f2d4a204",
@@ -775,7 +775,7 @@
       "groups": [
         "SynSIG"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "c1c3fe42147aa10068fd094df242fc844ee7860691692f06caf308713aa70fcd",
@@ -786,7 +786,7 @@
       "groups": [
         "SynSIG"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "6ce3f0ad7088eb9347aadd0ff0ba9c2ea8c8732f67d6c86227bc6393283cf6f4",
@@ -797,7 +797,7 @@
       "groups": [
         "SynSIG"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "f63b67d00783da2a29d47efbfce00a31cf74eb7d9db550b63250f0949eb92451",
@@ -808,7 +808,7 @@
       "groups": [
         "SpLC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "5a1acb7f425d06b2c82ae1a1262b61d4a0b4ea9dec4e2fa5a07ed6f909e2d0f7",
@@ -819,7 +819,7 @@
       "groups": [
         "SpLC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "57d00c0e28cbbee4c44d18da50db5d0947d666a67a7183a0555c4ae065190ed7",
@@ -830,7 +830,7 @@
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "1a112ed15e1b0f8201ca815f50d9487073ff07d302385abf51c00de214f9c5b1",
@@ -841,7 +841,7 @@
       "groups": [
         "AFCP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "323861f1e6864f52ecf3cafac53badc814cf72512fba416f6495291c37e58c24",
@@ -852,7 +852,7 @@
       "groups": [
         "AVISA"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "f1c47d7d6ed137e892f29f29b5de328a86515cb5f554ca42b215af6d90b1c045",
@@ -863,7 +863,7 @@
       "groups": [
         "AVISA"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "2bcef360743ec46a86641a3324fcbd773de045e444edbf99897961e2b67080cf",
@@ -874,7 +874,7 @@
       "groups": [
         "SLaTE"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "5549f1131dbe82262781d805b2bf8c1a6b08b47729ba6fd54ab5aa429dfef3f8",
@@ -885,7 +885,7 @@
       "groups": [
         "AFCP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "4fae3a9477e7186a75bb3af65b8212ca45848f47967425159fd91186f0054700",
@@ -896,7 +896,7 @@
       "groups": [
         "SIGdial"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "275673742d3426c1fdd945281a5a11fe1a6adb9443502a9529f24927e1e52992",
@@ -907,7 +907,7 @@
       "groups": [
         "SIGdial"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "aacd9f79219a1e5a73c578b249f6738bbd60f1dadb1dcc8069f876291a4573a2",
@@ -918,7 +918,7 @@
       "groups": [
         "SIGdial"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "96219c57524f4c3c06be3a04e0ec222bd102f7742e1ea89b450eb3e99c1c1b17",
@@ -929,18 +929,18 @@
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
-      "sha256": "54990eda14a479d036d6d4336bc32813b29f5983de323ba85a46ce568a3377b3",
-      "changed": false
+      "sha256": "27de4f83576fe743dbe92d7f9c18600f5556391573049948ad8f15eb5be0eb53",
+      "changed": true
     },
     {
       "url": "https://sites.google.com/view/aisv2027/home",
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "02f8f4df17f9f795be42dd6720100439b1da3ea118b0c8634e5ee4ff547fe7f2",
@@ -951,18 +951,18 @@
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "aab9de75e923cdc27639a0bcc2e77debc9055aab426e554f02259e9d54fe4554",
-      "changed": true
+      "changed": false
     },
     {
       "url": "https://sites.google.com/view/attackers-perspective-on-asv/",
       "groups": [
         "SIG-SPSC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "ed2e8b2569f642cc3bfdc231c4b563bc0870aaa4a2aa531b6e84ae5f3bf854e5",
@@ -973,7 +973,7 @@
       "groups": [
         "SIG-RoSP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "e64329108867c7841f8cd959ef2585ebb32700fb13faa20e214676ce84c42bb6",
@@ -984,7 +984,7 @@
       "groups": [
         "SIG-RoSP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "4c3e4f003bfc5393163fc81f2f060bb365df2adde8fbcdb74df0aec15d248e26",
@@ -995,7 +995,7 @@
       "groups": [
         "SIG-RoSP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "99037100226e5d6b9b666eba0b67a6d59152dfbfa6144dd9ffc22a21c64036b0",
@@ -1006,7 +1006,7 @@
       "groups": [
         "AFCP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "f84e3865501c6b6f2d71e523bdb5d9dcb5a20cffd6dccad40634e4c90a744f52",
@@ -1017,7 +1017,7 @@
       "groups": [
         "SIG-ILSP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "7d11c42385621492ddee0dce0fc619d9d49c741ab6b00929fc4598cbd38b3bce",
@@ -1028,7 +1028,7 @@
       "groups": [
         "SIG-CHILD"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "b8137de515b5b7a0c41203cd35903dff6c4cef7cac8499a697a7a32cd073e79d",
@@ -1039,7 +1039,7 @@
       "groups": [
         "SLaTE"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "f3d59b9c2a1508264f6cd41cb6216bf81ce95e00e39107105d8e68fbc5c6ff72",
@@ -1050,7 +1050,7 @@
       "groups": [
         "SLaTE"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "5c3d6a4cf66aa247efade6a3848183b9022210067a9f81f09535dbfcb16a94ec",
@@ -1061,7 +1061,7 @@
       "groups": [
         "SIGUL"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "c49c8701df5cd9bd439eea5638e5c021ee5fadfd807913adb5b12267f2e35889",
@@ -1072,7 +1072,7 @@
       "groups": [
         "SLaTE"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "0289d589f7bc165939b70b6e3c2ad46fc39920e9050e985fa2ea1d67de1b49b6",
@@ -1083,7 +1083,7 @@
       "groups": [
         "SIG-CHILD"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "504e6beaefa011b8c8504a711d90824b80ba9c28ccd0382a1bcbe91978d5cb43",
@@ -1094,7 +1094,7 @@
       "groups": [
         "SIG-CHILD"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "d905bad9bdc62a201e3d5e0f691500dae84b9f6ec5716f4f28656a8f4a23d9f8",
@@ -1105,7 +1105,7 @@
       "groups": [
         "SIG-SPSC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "b1941eac5beb5ad8408fbcb72a7e974fa3f391441058aff0c8f7744f00222aea",
@@ -1116,7 +1116,7 @@
       "groups": [
         "SProSIG"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "062cfcccb4091f7f74516696ca2c81d9e98fc1da78ab3954f5ca2cbd4a8d6057",
@@ -1127,7 +1127,7 @@
       "groups": [
         "SProSIG"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "fc3c61d69dbe97c61f05067911d7d9643fbe6bd6a502f653cca4fc2686671553",
@@ -1138,7 +1138,7 @@
       "groups": [
         "SIG-SPSC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "b83eec1a946356c413d619e61cd22719786e7152e4029a2b33363dca56079309",
@@ -1149,7 +1149,7 @@
       "groups": [
         "SIG-ILSP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "f29a9702bcb26afbb0d682fb70e5a16c433ac464743bff2a54fa0da4e5d4b060",
@@ -1160,7 +1160,7 @@
       "groups": [
         "AFCP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "unavailable",
       "error": "HTTPError",
       "changed": false
@@ -1170,7 +1170,7 @@
       "groups": [
         "AFCP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "unavailable",
       "error": "HTTPError",
       "changed": false
@@ -1180,7 +1180,7 @@
       "groups": [
         "AFCP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "unavailable",
       "error": "HTTPError",
       "changed": false
@@ -1190,7 +1190,7 @@
       "groups": [
         "AFCP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "unavailable",
       "error": "HTTPError",
       "changed": false
@@ -1200,7 +1200,7 @@
       "groups": [
         "AFCP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "unavailable",
       "error": "HTTPError",
       "changed": false
@@ -1210,7 +1210,7 @@
       "groups": [
         "AFCP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "unavailable",
       "error": "HTTPError",
       "changed": false
@@ -1220,7 +1220,7 @@
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "7c00818bc93ce4912d1c4cd60d7b726fd2e3d43ca135116ac25ca461919387cb",
@@ -1231,7 +1231,7 @@
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "2e186708d2d459f12af2bde9ba81b013abaf0984940ac26a13c0ef5747345249",
@@ -1242,7 +1242,7 @@
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "eec63a50898b8b47960ee4f9614051ea23f40f1328c44568e9aebe3639e6c3b2",
@@ -1253,7 +1253,7 @@
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "26af9e0c31e7307eed7e578f9e1784c9fac1e7ff3e0d03fa0109afc3d2cda173",
@@ -1264,7 +1264,7 @@
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "7568b93cd6d102fd3fd7588eaf8d9e9b2a32850ee4bc605a307211243b253973",
@@ -1275,7 +1275,7 @@
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "0df87515a24457c7cba80d7e78990a5d100526ea038e652af2f92fb2af46e1dd",
@@ -1286,7 +1286,7 @@
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "f8e23ddb2ba226a0f962e14a650c17dfbff85a5a6d66670a99953ec1dd70dd80",
@@ -1297,7 +1297,7 @@
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "d7351ffab7ec66462428a17509bbf2f05f46b60103e92b18c2f0e72fe57b5f96",
@@ -1308,7 +1308,7 @@
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "9692c62669bfe4bd60219f551e4b61b63f05c46ca2bbf97ba3a0c70c85b6e535",
@@ -1319,7 +1319,7 @@
       "groups": [
         "SIG-SPSC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "f13e65d760c074bea8cb934536fa5a3604aa44e7b981880966f6cfb71559b062",
@@ -1330,7 +1330,7 @@
       "groups": [
         "SIG-RoSP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "231133d860ca6537d08beb585f0df7b55f05426f8e81fff184f4ebc74539081f",
@@ -1341,7 +1341,7 @@
       "groups": [
         "SIG-RoSP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "8f1c90cf2bc4df9235905a62053f1a4e6cbc95379bc635097fc6766e5bc0d7dc",
@@ -1352,7 +1352,7 @@
       "groups": [
         "SIG-RoSP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "9396489362340ccf0bafc5c934f8d6e17a7ff8de2044e5001d6190fa41ea96f6",
@@ -1363,7 +1363,7 @@
       "groups": [
         "SIG-CSLP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "b187ba524858ff87162ab80202988bf121e4207befab4bec9939941670524fdc",
@@ -1374,7 +1374,7 @@
       "groups": [
         "SynSIG"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "0d368f1e0b548c2eb29b1ff3c4f6b94d750089216358391f877a46c04d620f81",
@@ -1385,7 +1385,7 @@
       "groups": [
         "SIGdial"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "ec5943eb846fb4a72ca0f11cee08be29b3206d4533dafa195b2614aa1e2fd4b1",
@@ -1396,7 +1396,7 @@
       "groups": [
         "SLPAT"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "b33b0ac0638d71a9e1b4552f1fccdcb4679d7c99bb3c1e3b15a55fec94c8eabe",
@@ -1407,7 +1407,7 @@
       "groups": [
         "SIGUL"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "b0c6db13c9f2b176de8edcba803a248e62f8910780337e3cf7ec60440fea3c52",
@@ -1418,7 +1418,7 @@
       "groups": [
         "SIGUL"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "bd2cee2b04cbd2715e37b8aac995f04894e11135e5286125a7c5504f2fd2fde4",
@@ -1429,51 +1429,51 @@
       "groups": [
         "SIG-HIST"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
-      "sha256": "421ecc27f1e6b14c18150558b84bc5edec7f54009661e02ac08a67721323062c",
-      "changed": false
+      "sha256": "973eb83dae867f174f3ef29c793b78be0a4182d399d5ef44d8205f257085dcf3",
+      "changed": true
     },
     {
       "url": "https://www.isca-archive.org/avsp_2026/",
       "groups": [
         "AVISA"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
-      "status": "retrieved",
-      "httpStatus": 200,
-      "sha256": "b62a74f580267c5fa1cfee485d2c44f8950f756c72fd647cabd71abaa8dc3630",
-      "changed": false
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
+      "status": "unavailable",
+      "error": "URLError",
+      "changed": false,
+      "lastSuccessfulHash": "b62a74f580267c5fa1cfee485d2c44f8950f756c72fd647cabd71abaa8dc3630"
     },
     {
       "url": "https://www.isca-archive.org/avsp_2026/davis26b_avsp.html",
       "groups": [
         "AVISA"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
-      "status": "retrieved",
-      "httpStatus": 200,
-      "sha256": "6d43bb11ad63bd6f9a09a6933fea52d2d7a5f287ce57842b24b9a15809bcd3f2",
-      "changed": false
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
+      "status": "unavailable",
+      "error": "URLError",
+      "changed": false,
+      "lastSuccessfulHash": "6d43bb11ad63bd6f9a09a6933fea52d2d7a5f287ce57842b24b9a15809bcd3f2"
     },
     {
       "url": "https://www.isca-archive.org/wocci_2025/",
       "groups": [
         "SIG-CHILD"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
-      "status": "retrieved",
-      "httpStatus": 200,
-      "sha256": "e2a99c3cf327169c1b7d762e6dc236acecb818146278201f2df27d153968673a",
-      "changed": false
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
+      "status": "unavailable",
+      "error": "URLError",
+      "changed": false,
+      "lastSuccessfulHash": "e2a99c3cf327169c1b7d762e6dc236acecb818146278201f2df27d153968673a"
     },
     {
       "url": "https://www.isca-cslp.org/web/",
       "groups": [
         "SIG-CSLP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "6f070fa3e6904eb5887c95a4d742638fac488c60076951bc74e132de0538815d",
@@ -1485,7 +1485,7 @@
         "ISCA",
         "ISCA resources"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "8fc4476ceb8cc6af2d80eadf959fd23452ecffb74ad8bf276dbd49d1fc1ab0b7",
@@ -1496,7 +1496,7 @@
       "groups": [
         "ISCA resources"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "651a755d314fb1b92f0142b11a202c7cb5ab8c787a528a65808521bd83fdaf8c",
@@ -1507,7 +1507,7 @@
       "groups": [
         "ISCA resources"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "3cebdf1ddd855be27560ff90975fc6498cb85fd13c2ac77d7cd790a5732866c8",
@@ -1518,7 +1518,7 @@
       "groups": [
         "ISCA resources"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "ee40e06242b39a26f7d41daffe2aa30e7ee4bc0e4d8d5a13250d32db77245adb",
@@ -1529,7 +1529,7 @@
       "groups": [
         "SIG-RoSP"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "8b2a888622ffbd69f916d36d5744c73a4a9c6d5bc906b064e0edf85a6c7898a0",
@@ -1540,10 +1540,10 @@
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
-      "sha256": "c6c019250d565caba03a3e94fe69b060a050a20649d661b8859b805f3240e049",
+      "sha256": "bd8adf69954be5d3e34cae3a07703b74fe85ba7b33c5dec00505d4c5cb4f67a2",
       "changed": true
     },
     {
@@ -1551,7 +1551,7 @@
       "groups": [
         "SpLC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "9dd718a71ea17eb6e033272e100c3c89d07b47d9fc78f68a55d385d65000dff4",
@@ -1562,7 +1562,7 @@
       "groups": [
         "SpLC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "e8c6a2f8af4961e4ddd60fd2ad8d7f60e90e4ab5f636d013a321493250e68882",
@@ -1573,7 +1573,7 @@
       "groups": [
         "SIGdial"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "7b0c09719bf7e869e1739fd80e13975b814a03302cedadbe5492489fab1df57c",
@@ -1584,7 +1584,7 @@
       "groups": [
         "SIG-HIST"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "564c2a1d2edc68efce2cbda88b5cf227878f7e6dedf63809a9a336e46a4db782",
@@ -1595,7 +1595,7 @@
       "groups": [
         "SIG-HIST"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "c888de7b0c6b2c9872923a734bb78fc0fd5311f9f71aefa777cafa03cc060c1e",
@@ -1606,7 +1606,7 @@
       "groups": [
         "SIG-HIST"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "8036901cd4b633a5add056617c8540fc875727145c9d250dc11dfeb909cf95c2",
@@ -1617,7 +1617,7 @@
       "groups": [
         "SIGdial"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "4b445e2ea5a14e1c70a1543f414fd974c91771d97e8e07c8e3ec658c2b15cb89",
@@ -1628,7 +1628,7 @@
       "groups": [
         "SpLC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "997e38a5d1fed751b80d601278bca0a9df919b72422d865b892f5ecd356a84a0",
@@ -1639,7 +1639,7 @@
       "groups": [
         "SProSIG"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "b8d465427a6c498a3f60b102e4941cd660290a1a90881b896521e623531a43b4",
@@ -1650,7 +1650,7 @@
       "groups": [
         "SIG-SPSC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "1de927f0f8a0241a6bf6c8f00e0b1575643e24c8df603468eaeb9d24d40bdd91",
@@ -1661,7 +1661,7 @@
       "groups": [
         "SIG-SPSC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "ab1824629bfac5865723bee2fbc4a0f77b2462dc92de3c6db6dc2f9be912f93c",
@@ -1672,18 +1672,18 @@
       "groups": [
         "SIG-SPSC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "a461e5628648e46770e5218dbc84ebe7846137bacaa282c35328889d26338bde",
-      "changed": true
+      "changed": false
     },
     {
       "url": "https://www.studi.aisv.it/index.php/home",
       "groups": [
         "AISV"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "9c7ef42f91785e6939c93fc289168460aa31f7b8fcdfadca7e35a9e82ff6d9c7",
@@ -1694,7 +1694,7 @@
       "groups": [
         "SIG-SPSC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "84a09f91b760ab83127997053e9a60751d2682fa7c25f86ff4db4ba233ca743e",
@@ -1705,7 +1705,7 @@
       "groups": [
         "SIG-SPSC"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
       "sha256": "b5dab9cf9438652dd75d6ca8db3aefc4e9cf29fe1fc765d3cb11180a154abb7d",
@@ -1716,10 +1716,10 @@
       "groups": [
         "SynSIG"
       ],
-      "checkedAt": "2026-12-03T23:33:23.171932+00:00",
+      "checkedAt": "2026-12-05T23:32:53.948420+00:00",
       "status": "retrieved",
       "httpStatus": 200,
-      "sha256": "119a1246850f45602c3ffebd22cae9e6b0b051679d8704cd996f1b906165426b",
+      "sha256": "638c5357b0328f559a38ce587152c25a1711ea62c72f1e0f2a165207d6bfc741",
       "changed": true
     }
   ],
