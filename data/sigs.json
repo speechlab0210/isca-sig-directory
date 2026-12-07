@@ -289,7 +289,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-02"
+      "contentReviewed": "2026-12-08"
     },
     {
       "acronym": "SpLC",
@@ -666,9 +666,9 @@
           "name": "ISCA SIG SLaTE Webinar Series",
           "type": "webinar-series",
           "cadence": "nominally monthly (first non-holiday Monday, 16:00 CET); recent scheduling is irregular",
-          "last": "Next scheduled: Haopeng Geng (The University of Tokyo), 7 Dec 2026, 16:00 CET, on a prompt-free approach to mispronunciation detection and diagnosis. Earlier 2026 listing: Mikko Kurimo (Aalto University), 5 May, 14:00 CET.",
+          "last": "Most recently scheduled: Haopeng Geng (The University of Tokyo), 7 Dec 2026, 16:00 CET, on a prompt-free approach to mispronunciation detection and diagnosis. No later dated session is listed. Earlier 2026 listing: Mikko Kurimo (Aalto University), 5 May, 14:00 CET.",
           "url": "https://sites.google.com/view/sigslate/webinar",
-          "reviewed": "2026-11-06"
+          "reviewed": "2026-12-08"
         },
         {
           "name": "Speak & Improve Challenge 2025 (spoken language assessment and feedback; 4 tasks: SGECF, SLA, SGEC, L2 ASR)",
@@ -703,12 +703,12 @@
         {
           "name": "ISCA SIG SLaTE Webinar Series",
           "active": true,
-          "cadence": "announced as monthly; 2026 schedule lists 5 May and an upcoming session on 7 Dec",
+          "cadence": "announced as monthly; the 2026 schedule lists 5 May and 7 Dec",
           "pageUrl": "https://sites.google.com/view/sigslate/webinar",
           "recUrl": "https://www.youtube.com/@ISCASIGSLaTE",
           "platform": "live-streamed (Eventbrite registration) with recordings posted to YouTube",
-          "notes": "Next scheduled webinar: Haopeng Geng (The University of Tokyo), 7 Dec 2026, 16:00 CET, “Beyond Acoustic Sparsity and Linguistic Bias: A Prompt-Free Paradigm for Mispronunciation Detection and Diagnosis”. The official page provides a registration link and says the talks are live-streamed and recorded. Earlier listings include six talks in 2024, three in 2025 and Mikko Kurimo on 5 May 2026; the recording archive remains available.",
-          "reviewed": "2026-11-06"
+          "notes": "Most recently scheduled webinar: Haopeng Geng (The University of Tokyo), 7 Dec 2026, 16:00 CET, “Beyond Acoustic Sparsity and Linguistic Bias: A Prompt-Free Paradigm for Mispronunciation Detection and Diagnosis”. The page retains the announcement but no longer shows its registration link; no later dated webinar is listed. Earlier listings include six talks in 2024, three in 2025 and Mikko Kurimo on 5 May 2026; the recording archive remains available.",
+          "reviewed": "2026-12-08"
         }
       ],
       "videos": [
@@ -835,7 +835,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-02"
+      "contentReviewed": "2026-12-08"
     },
     {
       "acronym": "SLPAT",
@@ -1293,7 +1293,7 @@
       ],
       "hasRec": true,
       "activeSeries": true,
-      "contentReviewed": "2026-12-02"
+      "contentReviewed": "2026-12-08"
     },
     {
       "acronym": "SIG-SLT",
@@ -1812,7 +1812,7 @@
       "videos": [],
       "hasRec": false,
       "activeSeries": false,
-      "contentReviewed": "2026-12-02"
+      "contentReviewed": "2026-12-08"
     },
     {
       "acronym": "SIG-ILSP",

@@ -380,9 +380,9 @@
     "title": "SLaTE Webinar — Haopeng Geng",
     "sig": "SLaTE",
     "url": "https://sites.google.com/view/sigslate/webinar",
-    "details": "“Beyond Acoustic Sparsity and Linguistic Bias: A Prompt-Free Paradigm for Mispronunciation Detection and Diagnosis”, 16:00 CET. Haopeng Geng, The University of Tokyo. Online; registration is linked from the official webinar page.",
+    "details": "“Beyond Acoustic Sparsity and Linguistic Bias: A Prompt-Free Paradigm for Mispronunciation Detection and Diagnosis”, scheduled for 7 Dec 2026 at 16:00 CET. Haopeng Geng, The University of Tokyo. Online; the organizer’s page retains the talk announcement.",
     "verified": true,
-    "reviewed": "2026-11-06"
+    "reviewed": "2026-12-08"
   },
   {
     "start": "2027-01-10",
@@ -460,5 +460,38 @@
     "details": "Nagoya, Japan; general chair Ryuichiro Higashinaka. Announced in the 2026 ISCA Topic SIG report (p. 23).",
     "verified": true,
     "reviewed": "2026-11-20"
+  },
+  {
+    "sig": "SLaTE",
+    "title": "SLaTE 2027 — initial paper submission deadline",
+    "start": "2027-06-09",
+    "end": null,
+    "displayDate": "9 Jun 2027 (Pacific Time)",
+    "details": "Initial paper submission deadline for the 11th Workshop on Speech and Language Technology in Education. The organizer lists a separate final paper submission deadline of 15 June; the submission portal is still to be announced.",
+    "url": "https://sites.google.com/view/slate-2027/important-dates",
+    "verified": true,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "sig": "SLaTE",
+    "title": "SLaTE 2027 — final paper submission deadline",
+    "start": "2027-06-15",
+    "end": null,
+    "displayDate": "15 Jun 2027 (Pacific Time)",
+    "details": "Final paper submission deadline for SLaTE 2027. The organizer lists 9 June for initial paper submission; the submission portal is still to be announced.",
+    "url": "https://sites.google.com/view/slate-2027/important-dates",
+    "verified": true,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "sig": "SLaTE",
+    "title": "SLaTE 2027 — 11th Workshop on Speech and Language Technology in Education",
+    "start": "2027-08-26",
+    "end": "2027-08-28",
+    "displayDate": "26–28 Aug 2027",
+    "details": "Interspeech 2027 satellite workshop in Brazil. The tentative program lists academic sessions on 26–27 August and a social outing on 28 August; venue details are to follow.",
+    "url": "https://sites.google.com/view/slate-2027/home",
+    "verified": true,
+    "reviewed": "2026-12-08"
   }
 ]
