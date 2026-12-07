@@ -1079,6 +1079,17 @@
       "changed": false
     },
     {
+      "url": "https://sites.google.com/view/slate-2027/home",
+      "groups": [
+        "SLaTE"
+      ],
+      "checkedAt": "2026-12-07T17:15:33.038570+00:00",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "sha256": "e27a7a17b1d2e1c3e065cc693f5b90d01459092b3e7c2d57ce0473826556e7eb",
+      "changed": true
+    },
+    {
       "url": "https://sites.google.com/view/wocbu/home",
       "groups": [
         "SIG-CHILD"

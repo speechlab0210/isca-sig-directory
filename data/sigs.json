@@ -647,6 +647,14 @@
       "description": "ISCA topic SIG bringing together researchers and practitioners from academia and industry working on speech and natural language processing for education (CALL, pronunciation training, spoken language assessment, tutoring systems). Runs a biennial SLaTE workshop (satellite of Interspeech) and a webinar series (announced as monthly, irregular since 2025) whose talks are live-streamed and mostly recorded.",
       "activities": [
         {
+          "name": "SLaTE 2027 — 11th Workshop on Speech and Language Technology in Education",
+          "type": "workshop",
+          "cadence": "2027 edition",
+          "last": "Announced in Brazil as a satellite workshop of Interspeech 2027. The official workshop website provides program, registration and submission information.",
+          "url": "https://sites.google.com/view/slate-2027/home",
+          "reviewed": "2026-12-08"
+        },
+        {
           "name": "SLaTE Workshop (Workshop on Speech and Language Technology in Education)",
           "type": "workshop",
           "cadence": "roughly biennial (2007, 2009, 2010, 2011, 2013, 2015, 2017, 2019, 2023, 2025; none in 2021 due to pandemic)",
