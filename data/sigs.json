@@ -403,7 +403,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-03"
+      "contentReviewed": "2026-12-10"
     },
     {
       "acronym": "SProSIG",
@@ -898,7 +898,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-03"
+      "contentReviewed": "2026-12-10"
     },
     {
       "acronym": "SIG-HIST",
@@ -1214,6 +1214,14 @@
           "last": "Listed as an outcome in the SIG’s 2026 annual report. The report provides the publisher’s collection reference; no current submission deadline is confirmed here.",
           "url": "https://isca-speech.org/resources/Documents/Special%20Interest%20Groups/TopicSIG/2026/TopicSIGmeeting2026.pdf#page=40",
           "reviewed": "2026-11-22"
+        },
+        {
+          "name": "SPSC 2026 and VoicePrivacy 2026 proceedings",
+          "type": "other",
+          "cadence": "2026 proceedings",
+          "last": "Proceedings of the joint symposium held in Sydney on 26 Sep 2026, added to the ISCA Archive on 8 Dec 2026.",
+          "url": "https://www.isca-archive.org/spsc_2026/",
+          "reviewed": "2026-12-10"
         }
       ],
       "series": [
@@ -1293,7 +1301,7 @@
       ],
       "hasRec": true,
       "activeSeries": true,
-      "contentReviewed": "2026-12-08"
+      "contentReviewed": "2026-12-10"
     },
     {
       "acronym": "SIG-SLT",
@@ -1399,7 +1407,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-03"
+      "contentReviewed": "2026-12-10"
     },
     {
       "acronym": "SIG-CSLP",
@@ -1888,7 +1896,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-03"
+      "contentReviewed": "2026-12-10"
     },
     {
       "acronym": "SIGRU",
