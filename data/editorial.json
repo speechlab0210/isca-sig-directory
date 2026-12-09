@@ -335,16 +335,6 @@
       ]
     },
     {
-      "name": "ISCSLP 2014 — keynotes + tutorials",
-      "sig": "SIG-CSLP",
-      "links": [
-        {
-          "label": "SuperLectures",
-          "href": "https://www.superlectures.com/iscslp2014/"
-        }
-      ]
-    },
-    {
       "name": "Oral sources study days (Giornata di studi sulle fonti orali)",
       "sig": "AISV",
       "links": [
@@ -385,7 +375,7 @@
     {
       "name": "ISCA Video Archive",
       "url": "https://www.isca-speech.org/Video-Archive",
-      "what": "ISCA’s index of recorded talks: Interspeech 2010–2022 (SuperLectures and/or per-year YouTube channels), Odyssey 2010–2016, ISCSLP 2014, the 2022 Remembering Sadaoki Furui workshop and a few lectures from Interspeech 2007. The videos are hosted elsewhere (SuperLectures, YouTube, University of Crete, Google Drive)."
+      "what": "ISCA’s index of recorded talks: Interspeech 2010–2022 (SuperLectures and/or per-year YouTube channels), Odyssey 2010–2016, the 2022 Remembering Sadaoki Furui workshop and a few lectures from Interspeech 2007. The videos are hosted elsewhere (SuperLectures, YouTube, University of Crete, Google Drive)."
     },
     {
       "name": "Per-conference Interspeech recordings",

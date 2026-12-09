@@ -1509,13 +1509,6 @@
           "url": "https://youtu.be/_p6yQeJKPAA",
           "kind": "youtube-video",
           "what": "Checked by AI against the live source via oEmbed (title 'ISCSLP 2022 Tutorial5', COLIPS SG channel)."
-        },
-        {
-          "title": "ISCSLP 2014 recordings on SuperLectures (Singapore, 12–14 Sep 2014)",
-          "url": "https://www.superlectures.com/iscslp2014/",
-          "kind": "video-page",
-          "what": "Historical archive of the 9th ISCSLP: opening ceremony, 3 keynotes and 4 tutorials (some split into parts). Linked from the ISCA Video Archive. Playback was previously checked on 3 Oct 2026; a fresh request timed out on 1 Nov, so current playback availability is unconfirmed.",
-          "reviewed": "2026-11-01"
         }
       ],
       "hasRec": true,

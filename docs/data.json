@@ -1509,13 +1509,6 @@
           "url": "https://youtu.be/_p6yQeJKPAA",
           "kind": "youtube-video",
           "what": "Checked by AI against the live source via oEmbed (title 'ISCSLP 2022 Tutorial5', COLIPS SG channel)."
-        },
-        {
-          "title": "ISCSLP 2014 recordings on SuperLectures (Singapore, 12–14 Sep 2014)",
-          "url": "https://www.superlectures.com/iscslp2014/",
-          "kind": "video-page",
-          "what": "Historical archive of the 9th ISCSLP: opening ceremony, 3 keynotes and 4 tutorials (some split into parts). Linked from the ISCA Video Archive. Playback was previously checked on 3 Oct 2026; a fresh request timed out on 1 Nov, so current playback availability is unconfirmed.",
-          "reviewed": "2026-11-01"
         }
       ],
       "hasRec": true,
@@ -2288,16 +2281,6 @@
         ]
       },
       {
-        "name": "ISCSLP 2014 — keynotes + tutorials",
-        "sig": "SIG-CSLP",
-        "links": [
-          {
-            "label": "SuperLectures",
-            "href": "https://www.superlectures.com/iscslp2014/"
-          }
-        ]
-      },
-      {
         "name": "Oral sources study days (Giornata di studi sulle fonti orali)",
         "sig": "AISV",
         "links": [
@@ -2338,7 +2321,7 @@
       {
         "name": "ISCA Video Archive",
         "url": "https://www.isca-speech.org/Video-Archive",
-        "what": "ISCA’s index of recorded talks: Interspeech 2010–2022 (SuperLectures and/or per-year YouTube channels), Odyssey 2010–2016, ISCSLP 2014, the 2022 Remembering Sadaoki Furui workshop and a few lectures from Interspeech 2007. The videos are hosted elsewhere (SuperLectures, YouTube, University of Crete, Google Drive)."
+        "what": "ISCA’s index of recorded talks: Interspeech 2010–2022 (SuperLectures and/or per-year YouTube channels), Odyssey 2010–2016, the 2022 Remembering Sadaoki Furui workshop and a few lectures from Interspeech 2007. The videos are hosted elsewhere (SuperLectures, YouTube, University of Crete, Google Drive)."
       },
       {
         "name": "Per-conference Interspeech recordings",
@@ -5133,6 +5116,10 @@
     "scope": "Official roster, every SIG profile/homepage, seminar indexes, event sources and association resources. A successful fetch is not a factual review."
   },
   "updates": [
+    {
+      "date": "2026-12-10",
+      "text": "Removed a historical SIG-CSLP recording archive from the directory and video guide following a removal request."
+    },
     {
       "date": "2026-12-10",
       "text": "Daily update: added the joint SPSC and VoicePrivacy 2026 proceedings in the ISCA Archive to the SIG-SPSC resources."
