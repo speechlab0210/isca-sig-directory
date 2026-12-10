@@ -504,7 +504,7 @@
       ],
       "hasRec": true,
       "activeSeries": true,
-      "contentReviewed": "2026-12-04"
+      "contentReviewed": "2026-12-11"
     },
     {
       "acronym": "SIGdial",
@@ -970,7 +970,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-04"
+      "contentReviewed": "2026-12-11"
     },
     {
       "acronym": "SIG-CHILD",
@@ -1513,7 +1513,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-04"
+      "contentReviewed": "2026-12-11"
     },
     {
       "acronym": "AFCP",
@@ -1941,7 +1941,7 @@
       "videos": [],
       "hasRec": false,
       "activeSeries": false,
-      "contentReviewed": "2026-12-04"
+      "contentReviewed": "2026-12-11"
     }
   ]
 }
