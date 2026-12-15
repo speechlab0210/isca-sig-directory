@@ -403,7 +403,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-10"
+      "contentReviewed": "2026-12-16"
     },
     {
       "acronym": "SProSIG",
@@ -1143,9 +1143,9 @@
           "name": "SPSC Webinar & Café Sessions (webinar series; one Café journal-club session listed, Aug 2020)",
           "type": "webinar-series",
           "cadence": "webinar announced as once a month (first Monday preferred, flexible); Café journal club announced as monthly but only one session listed (27 Aug 2020)",
-          "last": "Checked by AI 4 Dec 2026: the organizer’s web index lists Yanyun Wang’s 21 Oct 2026 webinar under Past webinars. No recording link is provided for that entry. Pierre Fernandez’s 7 Oct webinar retains its recording link; no future session is listed.",
+          "last": "Tentative webinars are listed for January and April 2027; exact dates, titles and registration links are to be announced. Yanyun Wang’s 21 Oct 2026 webinar remains under Past webinars without a recording link. Pierre Fernandez’s 7 Oct recording remains available.",
           "url": "https://www.spsc-sig.org/webinar",
-          "reviewed": "2026-12-04"
+          "reviewed": "2026-12-16"
         },
         {
           "name": "SPSC Symposium (ISCA Symposium on Security and Privacy in Speech Communication)",
@@ -1159,9 +1159,9 @@
           "name": "VoicePrivacy Challenge (voice anonymization; workshop co-held with SPSC Symposium)",
           "type": "challenge",
           "cadence": "roughly biennial (2020, 2022, 2024, 2026)",
-          "last": "4th edition: workshop held 26 Sep 2026 in Sydney with the SPSC Symposium / Interspeech 2026. Results and team system descriptions are available on the challenge website.",
+          "last": "The VoicePrivacy 2026 workshop was held on 26 Sep 2026 in Sydney; results and system descriptions remain available. The Second VoicePrivacy Attacker Challenge at Interspeech 2027 evaluates attacks on the 2026 anonymization systems in English and multilingual tracks. Challenge scores and system descriptions are due 16 Feb 2027 at 23:59 Anywhere on Earth (AoE).",
           "url": "https://www.voiceprivacychallenge.org/",
-          "reviewed": "2026-10-07"
+          "reviewed": "2026-12-16"
         },
         {
           "name": "ASVspoof Challenge (Automatic Speaker Verification Spoofing and Countermeasures; affiliated with SIG)",
@@ -1232,8 +1232,8 @@
           "pageUrl": "https://www.spsc-sig.org/webinar",
           "recUrl": "https://www.youtube.com/@SPSCWebinar",
           "platform": "YouTube (2025-2026 talks) + EURECOM mediaserver / Nudgis (2020-2025 talks)",
-          "notes": "The web index now lists Yanyun Wang’s 21 Oct 2026 webinar under Past webinars, with registration and paper links but no recording link. Pierre Fernandez’s 7 Oct recording remains available in the index.",
-          "reviewed": "2026-12-04"
+          "notes": "Tentative webinars are listed for January and April 2027, with exact dates, titles and registration links to be announced. Yanyun Wang’s 21 Oct 2026 entry has no recording link; Pierre Fernandez’s 7 Oct recording remains available.",
+          "reviewed": "2026-12-16"
         },
         {
           "name": "SPSC Café (journal club)",
@@ -1773,6 +1773,14 @@
           "reviewed": "2026-11-29"
         },
         {
+          "name": "IberSPEECH 2026 proceedings in the ISCA Archive",
+          "type": "other",
+          "cadence": null,
+          "last": "Proceedings of IberSPEECH 2026, Madrid, 18–20 Nov 2026, added to the ISCA Archive on 15 Dec 2026. DOI: 10.21437/IberSPEECH.2026.",
+          "url": "https://isca-archive.org/iberspeech_2026/",
+          "reviewed": "2026-12-16"
+        },
+        {
           "name": "PROPOR — International Conference on Computational Processing of Portuguese (historically SIG-IL-endorsed; the 2026 site no longer lists ISCA/SIG-IL among supporters)",
           "type": "conference",
           "cadence": "biennial",
@@ -1889,7 +1897,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-10"
+      "contentReviewed": "2026-12-16"
     },
     {
       "acronym": "SIGRU",

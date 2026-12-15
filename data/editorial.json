@@ -11,7 +11,7 @@
       "pill": "live",
       "cad": "webinar series · since Jul 2020",
       "text": "Speech-security and privacy webinars. Historical slides and recordings are indexed on the website; newer recordings are on the SIG YouTube channel.",
-      "next": "Yanyun Wang’s 21 Oct 2026 webinar is now listed under Past webinars, with no recording link. Most recent dated recording in the web index: Pierre Fernandez, 7 Oct 2026. No future session is listed.",
+      "next": "Tentative webinars: January and April 2027; exact dates, titles and registration links to be announced. The 21 Oct 2026 webinar still has no recording link; the 7 Oct recording remains available.",
       "links": [
         {
           "label": "Historical web index",
@@ -22,7 +22,7 @@
           "href": "https://www.youtube.com/@SPSCWebinar"
         }
       ],
-      "reviewed": "2026-12-04"
+      "reviewed": "2026-12-16"
     },
     {
       "name": "Speech Prosody Lectures",
@@ -414,8 +414,8 @@
     {
       "name": "ISCA Distinguished Lecturers",
       "url": "https://www.isca-speech.org/Distinguished-Lecturers",
-      "what": "The programme moved online following the 12 Mar 2026 Board decision. Its page scheduled two-hour lectures by Kai Yu, Joseph Keshet and Kong Aik Lee on 5, 14 and 30 Oct 2026, 13:00–15:00 UTC. These dates and registration deadlines have passed; the page does not confirm recordings or that each lecture took place.",
-      "reviewed": "2026-11-01"
+      "what": "Nominations are open for the two-year Distinguished Lecturer term beginning in 2027. The nomination form and two references must be received by 31 Mar 2027. ISCA plans online lectures for this cycle; any ISCA member except a current Board member is eligible, including self-nominees.",
+      "reviewed": "2026-12-16"
     },
     {
       "name": "ISCA International Virtual Seminars",

@@ -1,5 +1,27 @@
 [
   {
+    "start": "2027-02-16",
+    "end": null,
+    "displayDate": "16 Feb 2027",
+    "title": "Second VoicePrivacy Attacker Challenge — scores and system descriptions due",
+    "sig": "SIG-SPSC",
+    "url": "https://www.voiceprivacychallenge.org/attacker2027/",
+    "details": "Submission deadline: 23:59 Anywhere on Earth (AoE). English and multilingual tracks evaluate attacks on VoicePrivacy 2026 anonymization systems. Interspeech paper submissions follow the conference’s separate deadlines and time-zone rules.",
+    "verified": true,
+    "reviewed": "2026-12-16"
+  },
+  {
+    "start": "2027-03-31",
+    "end": null,
+    "displayDate": "31 Mar 2027",
+    "title": "ISCA Distinguished Lecturers 2027 — nomination deadline",
+    "sig": "ISCA",
+    "url": "https://www.isca-speech.org/Distinguished-Lecturers",
+    "details": "ISCA must receive the nomination form and two references by this date for the two-year term beginning in 2027. The programme plans online lectures. The source does not specify a cutoff time or time zone.",
+    "verified": true,
+    "reviewed": "2026-12-16"
+  },
+  {
     "start": "2026-09-03",
     "end": "2026-09-04",
     "displayDate": "3–4 Sep 2026",
