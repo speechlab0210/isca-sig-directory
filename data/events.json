@@ -457,9 +457,31 @@
     "title": "DiSS 2027 — 13th Workshop on Disfluency in Spontaneous Speech",
     "sig": "AISV",
     "url": "https://labalps.github.io/events/DiSS2027/",
-    "details": "Free University of Bozen-Bolzano, Italy. The workshop focuses on disfluencies in spontaneous speech and is listed among AISV-sponsored events.",
+    "details": "Free University of Bozen-Bolzano, Italy. The workshop focuses on disfluencies in spontaneous speech and is listed among AISV-sponsored events. Registration is open; camera-ready papers and author registration are due 21 Dec 2026, and general registration closes 10 Jan 2027.",
     "verified": true,
-    "reviewed": "2026-11-15"
+    "reviewed": "2026-12-18"
+  },
+  {
+    "sig": "AISV",
+    "title": "DiSS 2027 — camera-ready and author registration deadline",
+    "start": "2026-12-21",
+    "end": null,
+    "displayDate": "21 Dec 2026",
+    "details": "Camera-ready papers and author registration for the 13th Workshop on Disfluency in Spontaneous Speech are both due 21 Dec 2026, extended from 1 Dec and 7 Dec respectively. The organizer does not specify a cutoff time or time zone.",
+    "url": "https://labalps.github.io/events/DiSS2027/Callforpapers/",
+    "verified": true,
+    "reviewed": "2026-12-18"
+  },
+  {
+    "sig": "AISV",
+    "title": "DiSS 2027 — general registration deadline",
+    "start": "2027-01-10",
+    "end": null,
+    "displayDate": "10 Jan 2027",
+    "details": "General registration deadline for DiSS 2027, held 4–5 Feb 2027 at the Free University of Bozen-Bolzano, Italy. Authors have an earlier registration deadline of 21 Dec 2026. The organizer does not specify a cutoff time or time zone.",
+    "url": "https://labalps.github.io/events/DiSS2027/Callforpapers/",
+    "verified": true,
+    "reviewed": "2026-12-18"
   },
   {
     "start": "2027-04-30",
