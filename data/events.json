@@ -182,9 +182,9 @@
     "title": "AISV 2027, Macerata",
     "sig": "AISV",
     "url": "https://sites.google.com/view/aisv2027/home",
-    "details": "23rd national conference, 'Dare corpo alla voce. Rappresentazione grafica e annotazione linguistica', Dipartimento di Studi Umanistici, Università degli Studi di Macerata.",
+    "details": "23rd national conference, 'Dare corpo alla voce. Rappresentazione grafica e annotazione linguistica', Dipartimento di Studi Umanistici, Università degli Studi di Macerata. The conference takes place in Aula Shakespeare, Polo Didattico Giuseppe Tucci, Via Morbiducci 40, Macerata.",
     "verified": true,
-    "reviewed": "2026-10-03"
+    "reviewed": "2026-12-20"
   },
   {
     "start": "2027-09-06",
@@ -206,7 +206,7 @@
     "url": "https://ling.cuhk.edu.hk/tai2027/",
     "details": "The abstract submission deadline has been extended from 6 to 20 Dec 2026, Anywhere on Earth; abstract submission opened 12 Oct 2026. Conference: 27–29 May 2027, The Chinese University of Hong Kong.",
     "verified": true,
-    "reviewed": "2026-12-17"
+    "reviewed": "2026-12-20"
   },
   {
     "start": "2027-05-27",
@@ -415,7 +415,7 @@
     "url": "https://conference-spbu.ru/en/conference/57/",
     "details": "Applications with abstracts are accepted from 30 Oct 2026 through 10 Jan 2027, with no deadline extension announced. Decisions are due by 16 Feb 2027. Conference: 23–29 Mar 2027, St. Petersburg State University. No cutoff time or time zone is specified.",
     "verified": true,
-    "reviewed": "2026-11-06"
+    "reviewed": "2026-12-20"
   },
   {
     "start": "2026-12-15",
@@ -470,7 +470,7 @@
     "details": "Camera-ready papers and author registration for the 13th Workshop on Disfluency in Spontaneous Speech are both due 21 Dec 2026, extended from 1 Dec and 7 Dec respectively. The organizer does not specify a cutoff time or time zone.",
     "url": "https://labalps.github.io/events/DiSS2027/Callforpapers/",
     "verified": true,
-    "reviewed": "2026-12-18"
+    "reviewed": "2026-12-20"
   },
   {
     "sig": "AISV",
@@ -481,7 +481,7 @@
     "details": "General registration deadline for DiSS 2027, held 4–5 Feb 2027 at the Free University of Bozen-Bolzano, Italy. Authors have an earlier registration deadline of 21 Dec 2026. The organizer does not specify a cutoff time or time zone.",
     "url": "https://labalps.github.io/events/DiSS2027/Callforpapers/",
     "verified": true,
-    "reviewed": "2026-12-18"
+    "reviewed": "2026-12-20"
   },
   {
     "start": "2027-04-30",
@@ -537,5 +537,27 @@
     "url": "https://sites.google.com/view/slate-2027/home",
     "verified": true,
     "reviewed": "2026-12-08"
+  },
+  {
+    "sig": "AISV",
+    "title": "AISV 2027 — optional Studi AISV paper deadline",
+    "start": "2027-04-30",
+    "end": null,
+    "displayDate": "30 Apr 2027",
+    "details": "Authors presenting at the Macerata conference may submit a full paper for the Studi AISV volume. Papers undergo a separate peer review. Authors seeking the Franco Ferrero Prize should indicate their interest when submitting the paper.",
+    "url": "https://sites.google.com/view/aisv2027/call-for-papers",
+    "verified": true,
+    "reviewed": "2026-12-20"
+  },
+  {
+    "sig": "SLaTE",
+    "title": "SLaTE 2027 — camera-ready paper deadline",
+    "start": "2027-07-19",
+    "end": null,
+    "displayDate": "19 Jul 2027 (Pacific Time)",
+    "details": "Camera-ready papers for SLaTE 2027 are due on 19 July, following author notifications on 9 July. Both dates use Pacific Time. The organizer lists no cutoff hour.",
+    "url": "https://sites.google.com/view/slate-2027/important-dates",
+    "verified": true,
+    "reviewed": "2026-12-20"
   }
 ]

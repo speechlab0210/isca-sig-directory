@@ -129,7 +129,7 @@
       "kind": "topic",
       "website": "https://avisa.loria.fr/",
       "iscaUrl": "https://isca-speech.org/Audio-Visual-Speech-AVISA",
-      "description": "ISCA's second-oldest SIG (founded Dec 5, 1998, in memory of Christian Benoît), uniting researchers in auditory-visual speech perception, production, recognition and synthesis across psychology, engineering, neuroscience, linguistics and robotics. Its flagship activity is the biennial AVSP (Auditory-Visual Speech Processing) workshop series, returning in 2026 after a seven-year hiatus.",
+      "description": "ISCA's second-oldest SIG (founded Dec 5, 1998, in memory of Christian Benoît), uniting researchers in auditory-visual speech perception, production, recognition and synthesis across psychology, engineering, neuroscience, linguistics and robotics. Its flagship AVSP (Auditory-Visual Speech Processing) workshop series resumed in Sydney in October 2026 after a seven-year hiatus.",
       "activities": [
         {
           "name": "AVSP — International Conference on Auditory-Visual Speech Processing (workshop series since 1997; 15 editions 1997–2019, then hiatus)",
@@ -183,7 +183,7 @@
       "videos": [],
       "hasRec": false,
       "activeSeries": false,
-      "contentReviewed": "2026-12-07"
+      "contentReviewed": "2026-12-20"
     },
     {
       "acronym": "SIGUL",
@@ -733,7 +733,7 @@
       ],
       "hasRec": true,
       "activeSeries": true,
-      "contentReviewed": "2026-12-13"
+      "contentReviewed": "2026-12-20"
     },
     {
       "acronym": "SIGML",
@@ -1129,7 +1129,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-13"
+      "contentReviewed": "2026-12-20"
     },
     {
       "acronym": "SIG-SPSC",
@@ -1755,7 +1755,7 @@
       ],
       "hasRec": true,
       "activeSeries": true,
-      "contentReviewed": "2026-10-03"
+      "contentReviewed": "2026-12-20"
     },
     {
       "acronym": "SIG-IL",
