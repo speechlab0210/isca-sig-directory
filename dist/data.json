@@ -1638,8 +1638,9 @@
           "name": "Studi AISV (open-access volume series, since 2015)",
           "type": "journal",
           "cadence": "roughly annual",
-          "last": "Vol. 13, 2025",
-          "url": "https://www.studi.aisv.it/index.php/home"
+          "last": "Vol. 14 (2025), Sound and meaning; published 11 Nov 2026. Vol. 13 (2025) remains available in the archive.",
+          "url": "https://www.studi.aisv.it/index.php/home/issue/archive",
+          "reviewed": "2026-12-19"
         },
         {
           "name": "AISV summer schools (scuole estive)",
@@ -5156,6 +5157,10 @@
     "scope": "Official roster, every SIG profile/homepage, seminar indexes, event sources and association resources. A successful fetch is not a factual review."
   },
   "updates": [
+    {
+      "date": "2026-12-19",
+      "text": "Updated Studi AISV to Vol. 14 (2025), Sound and meaning, with its 11 November 2026 publication date, and linked the official issue archive following an approved source correction."
+    },
     {
       "date": "2026-12-18",
       "text": "Daily update: noted that DiSS 2027 registration is open and added its 21 December camera-ready and author registration deadline and 10 January general registration deadline."

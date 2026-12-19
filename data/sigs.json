@@ -1638,8 +1638,9 @@
           "name": "Studi AISV (open-access volume series, since 2015)",
           "type": "journal",
           "cadence": "roughly annual",
-          "last": "Vol. 13, 2025",
-          "url": "https://www.studi.aisv.it/index.php/home"
+          "last": "Vol. 14 (2025), Sound and meaning; published 11 Nov 2026. Vol. 13 (2025) remains available in the archive.",
+          "url": "https://www.studi.aisv.it/index.php/home/issue/archive",
+          "reviewed": "2026-12-19"
         },
         {
           "name": "AISV summer schools (scuole estive)",
