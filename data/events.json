@@ -220,15 +220,15 @@
     "reviewed": "2026-11-01"
   },
   {
-    "start": "2027-01-12",
+    "start": "2027-02-12",
     "end": null,
-    "displayDate": "12 Jan 2027",
+    "displayDate": "12 Feb 2027",
     "title": "Blizzard Challenge 2027 — team registration closes",
     "sig": "SynSIG",
     "url": "https://nilc-nlp.github.io/ssw-2027/blizzard-challenge.html",
-    "details": "Accented zero-shot TTS for spontaneous Portuguese speech (São Paulo, Recife and European Portuguese accents). Preliminary timeline: test data released 1 Feb 2027; results workshop 9 Sep 2027, Maceió.",
+    "details": "Teams can enter either or both tasks for zero-shot synthesis of spontaneous Portuguese speech with São Paulo, Recife and European Portuguese accents. PH1 requires reproducible systems with openly available code, weights and training data. PH2 has no such restrictions. The organizers moved the test data release to 1 Mar 2027.",
     "verified": true,
-    "reviewed": "2026-10-03"
+    "reviewed": "2026-12-22"
   },
   {
     "start": "2027-04-01",
@@ -415,7 +415,7 @@
     "url": "https://conference-spbu.ru/en/conference/57/",
     "details": "Applications with abstracts are accepted from 30 Oct 2026 through 10 Jan 2027, with no deadline extension announced. Decisions are due by 16 Feb 2027. Conference: 23–29 Mar 2027, St. Petersburg State University. No cutoff time or time zone is specified.",
     "verified": true,
-    "reviewed": "2026-12-21"
+    "reviewed": "2026-12-22"
   },
   {
     "start": "2026-12-15",
@@ -457,9 +457,9 @@
     "title": "DiSS 2027 — 13th Workshop on Disfluency in Spontaneous Speech",
     "sig": "AISV",
     "url": "https://labalps.github.io/events/DiSS2027/",
-    "details": "Free University of Bozen-Bolzano, Italy. The workshop focuses on disfluencies in spontaneous speech and is listed among AISV-sponsored events. Registration is open; camera-ready papers and author registration are due 21 Dec 2026, and general registration closes 10 Jan 2027.",
+    "details": "Free University of Bozen-Bolzano, Italy. AISV lists this workshop on disfluencies in spontaneous speech among its sponsored events. General registration closes on 10 Jan 2027. The organizers set 21 Dec 2026 as the deadline for camera-ready papers and author registration.",
     "verified": true,
-    "reviewed": "2026-12-18"
+    "reviewed": "2026-12-22"
   },
   {
     "sig": "AISV",
@@ -467,10 +467,10 @@
     "start": "2026-12-21",
     "end": null,
     "displayDate": "21 Dec 2026",
-    "details": "Camera-ready papers and author registration for the 13th Workshop on Disfluency in Spontaneous Speech are both due 21 Dec 2026, extended from 1 Dec and 7 Dec respectively. The organizer does not specify a cutoff time or time zone.",
+    "details": "The organizers extended both deadlines to 21 Dec 2026. The original dates were 1 Dec for camera-ready papers and 7 Dec for author registration. The call lists no cutoff time or time zone.",
     "url": "https://labalps.github.io/events/DiSS2027/Callforpapers/",
     "verified": true,
-    "reviewed": "2026-12-21"
+    "reviewed": "2026-12-22"
   },
   {
     "sig": "AISV",
@@ -478,10 +478,10 @@
     "start": "2027-01-10",
     "end": null,
     "displayDate": "10 Jan 2027",
-    "details": "General registration deadline for DiSS 2027, held 4–5 Feb 2027 at the Free University of Bozen-Bolzano, Italy. Authors have an earlier registration deadline of 21 Dec 2026. The organizer does not specify a cutoff time or time zone.",
+    "details": "General registration closes on 10 Jan 2027 for the 4–5 Feb workshop at the Free University of Bozen-Bolzano, Italy. The organizers set a separate author registration deadline of 21 Dec 2026. The call lists no cutoff time or time zone.",
     "url": "https://labalps.github.io/events/DiSS2027/Callforpapers/",
     "verified": true,
-    "reviewed": "2026-12-21"
+    "reviewed": "2026-12-22"
   },
   {
     "start": "2027-04-30",
@@ -559,5 +559,38 @@
     "url": "https://sites.google.com/view/slate-2027/important-dates",
     "verified": true,
     "reviewed": "2026-12-20"
+  },
+  {
+    "sig": "SynSIG",
+    "title": "Blizzard Challenge 2027 — system submission deadline",
+    "start": "2027-04-12",
+    "end": null,
+    "displayDate": "12 Apr 2027 (23:59 AoE)",
+    "details": "Teams must submit their Portuguese speech synthesis systems by 23:59 Anywhere on Earth. The last day to pay the registration fee is 13 Apr. Evaluation begins on 19 Apr.",
+    "url": "https://nilc-nlp.github.io/ssw-2027/blizzard-challenge.html",
+    "verified": true,
+    "reviewed": "2026-12-22"
+  },
+  {
+    "sig": "SynSIG",
+    "title": "Blizzard Challenge 2027 — PH1 reproducibility deadline",
+    "start": "2027-04-18",
+    "end": null,
+    "displayDate": "18 Apr 2027",
+    "details": "Teams entering Portuguese Hub Task 1 (PH1) must send the organizers links to their source code, model weights and an example of how to run inference. This requirement applies only to PH1.",
+    "url": "https://nilc-nlp.github.io/ssw-2027/blizzard-challenge.html",
+    "verified": true,
+    "reviewed": "2026-12-22"
+  },
+  {
+    "sig": "SynSIG",
+    "title": "Blizzard Challenge 2027 workshop",
+    "start": "2027-09-09",
+    "end": null,
+    "displayDate": "9 Sep 2027",
+    "details": "The workshop takes place in Maceió, Alagoas, Brazil, the day after SSW14 ends. The challenge covers zero-shot synthesis of spontaneous Portuguese speech in three accents.",
+    "url": "https://nilc-nlp.github.io/ssw-2027/blizzard-challenge.html",
+    "verified": true,
+    "reviewed": "2026-12-22"
   }
 ]
