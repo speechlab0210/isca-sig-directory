@@ -6,9 +6,9 @@
     "title": "Second VoicePrivacy Attacker Challenge — scores and system descriptions due",
     "sig": "SIG-SPSC",
     "url": "https://www.voiceprivacychallenge.org/attacker2027/",
-    "details": "Submission deadline: 23:59 Anywhere on Earth (AoE). English and multilingual tracks evaluate attacks on VoicePrivacy 2026 anonymization systems. Interspeech paper submissions follow the conference’s separate deadlines and time-zone rules.",
+    "details": "Scores and system descriptions are due by 23:59 Anywhere on Earth (AoE). The organizers list version 1.1 of the evaluation plan for the English and multilingual tracks. Interspeech papers follow the conference’s separate deadlines and time-zone rules.",
     "verified": true,
-    "reviewed": "2026-12-16"
+    "reviewed": "2026-12-23"
   },
   {
     "start": "2027-03-31",
@@ -390,10 +390,10 @@
     "displayDate": "23–29 Mar 2027",
     "title": "LV International Philological Conference, St. Petersburg",
     "sig": "SIGRU",
-    "url": "https://conference-spbu.ru/en/conference/57/",
-    "details": "Officially announced dates for the recurring philological conference associated with SIGRU’s phonetics activities; consult the organizer for the detailed sections.",
+    "url": "https://conference-spbu.ru/en/conference/57/section/1662/",
+    "details": "The Phonetics and Phonosemantics section at St. Petersburg State University has two subsections. Phonetics covers topics including prosody, speech perception and digital speech processing. Phonosemantics explores how speech sounds relate to meaning. The dates shown cover the full conference.",
     "verified": true,
-    "reviewed": "2026-11-01"
+    "reviewed": "2026-12-23"
   },
   {
     "start": "2026-12-07",
@@ -413,9 +413,9 @@
     "title": "LV International Philological Conference — abstract submission deadline",
     "sig": "SIGRU",
     "url": "https://conference-spbu.ru/en/conference/57/",
-    "details": "Applications with abstracts are accepted from 30 Oct 2026 through 10 Jan 2027, with no deadline extension announced. Decisions are due by 16 Feb 2027. Conference: 23–29 Mar 2027, St. Petersburg State University. No cutoff time or time zone is specified.",
+    "details": "St. Petersburg State University accepts abstracts from 30 Oct 2026 through 10 Jan 2027 and states that it will not extend the deadline. Decisions are due by 16 Feb. The conference runs from 23 to 29 Mar 2027 in Russian, English and French. The call gives no cutoff time or time zone.",
     "verified": true,
-    "reviewed": "2026-12-22"
+    "reviewed": "2026-12-23"
   },
   {
     "start": "2026-12-15",
@@ -457,9 +457,9 @@
     "title": "DiSS 2027 — 13th Workshop on Disfluency in Spontaneous Speech",
     "sig": "AISV",
     "url": "https://labalps.github.io/events/DiSS2027/",
-    "details": "Free University of Bozen-Bolzano, Italy. AISV lists this workshop on disfluencies in spontaneous speech among its sponsored events. General registration closes on 10 Jan 2027. The organizers set 21 Dec 2026 as the deadline for camera-ready papers and author registration.",
+    "details": "This AISV-sponsored workshop takes place in room C3.06 on the main campus of the Free University of Bozen-Bolzano, Italy. General registration closes on 10 Jan 2027. The organizers announced three ISCA grants for students and early-career researchers. The registration page gives no grant application deadline.",
     "verified": true,
-    "reviewed": "2026-12-22"
+    "reviewed": "2026-12-23"
   },
   {
     "sig": "AISV",
@@ -481,7 +481,7 @@
     "details": "General registration closes on 10 Jan 2027 for the 4–5 Feb workshop at the Free University of Bozen-Bolzano, Italy. The organizers set a separate author registration deadline of 21 Dec 2026. The call lists no cutoff time or time zone.",
     "url": "https://labalps.github.io/events/DiSS2027/Callforpapers/",
     "verified": true,
-    "reviewed": "2026-12-22"
+    "reviewed": "2026-12-23"
   },
   {
     "start": "2027-04-30",
@@ -592,5 +592,16 @@
     "url": "https://nilc-nlp.github.io/ssw-2027/blizzard-challenge.html",
     "verified": true,
     "reviewed": "2026-12-22"
+  },
+  {
+    "sig": "AISV",
+    "title": "AISV 2027 — revised papers for Studi AISV due",
+    "start": "2027-09-01",
+    "end": null,
+    "displayDate": "1 Sep 2027",
+    "details": "Authors who submit a paper for the optional Studi AISV volume by 30 Apr 2027 can expect peer review results on 1 Jul. Revised papers are due on 1 Sep. The organizers give no cutoff time or time zone.",
+    "url": "https://sites.google.com/view/aisv2027/iscrizioni-e-scadenze-registration-and-important-dates",
+    "verified": true,
+    "reviewed": "2026-12-23"
   }
 ]

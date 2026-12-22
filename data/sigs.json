@@ -971,7 +971,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-17"
+      "contentReviewed": "2026-12-23"
     },
     {
       "acronym": "SIG-CHILD",
@@ -1514,7 +1514,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-17"
+      "contentReviewed": "2026-12-23"
     },
     {
       "acronym": "AFCP",
@@ -1632,8 +1632,9 @@
           "name": "Convegno Nazionale AISV (annual national conference)",
           "type": "conference",
           "cadence": "annual (usually Jan-Feb)",
-          "last": "XXII: 22-24 Jan 2026, University of Milan ('Fonetica sperimentale sul campo per la documentazione linguistica'); XXIII announced: 24-26 Feb 2027, University of Macerata",
-          "url": "https://www.aisv.it/convegni"
+          "last": "The 23rd conference, “Dare corpo alla voce. Rappresentazione grafica e annotazione linguistica”, takes place at the University of Macerata on 24–26 Feb 2027. The University of Milan hosted the 22nd conference, “Fonetica sperimentale sul campo per la documentazione linguistica”, on 22–24 Jan 2026.",
+          "url": "https://www.aisv.it/convegni",
+          "reviewed": "2026-12-23"
         },
         {
           "name": "Studi AISV (open-access volume series, since 2015)",
@@ -1920,9 +1921,9 @@
           "name": "Phonetics section of the annual International Philological Conference, St. Petersburg State University (ISCA-supported in 2008; listed in SIGRU's 2025 report to ISCA)",
           "type": "conference",
           "cadence": "annual (March)",
-          "last": "The LV International Philological Conference is announced for 23–29 Mar 2027 at St. Petersburg State University. Earlier editions: LIII, 25–31 Mar 2025, and LIV, 24–30 Mar 2026.",
+          "last": "The LV International Philological Conference at St. Petersburg State University runs from 23 to 29 Mar 2027. Its Phonetics and Phonosemantics section is part of the Experimental and Applied Linguistics programme. Earlier editions ran on 25–31 Mar 2025 (LIII) and 24–30 Mar 2026 (LIV).",
           "url": "https://conference-spbu.ru/en/conference/57/",
-          "reviewed": "2026-11-01"
+          "reviewed": "2026-12-23"
         },
         {
           "name": "Printed/PDF proceedings volumes of the AR3 seminars (e.g. AR3-2023 'Труды десятого междисциплинарного семинара', Skifia-print, St. Petersburg)",
