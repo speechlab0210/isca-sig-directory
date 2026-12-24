@@ -6,9 +6,9 @@
     "title": "Second VoicePrivacy Attacker Challenge — scores and system descriptions due",
     "sig": "SIG-SPSC",
     "url": "https://www.voiceprivacychallenge.org/attacker2027/",
-    "details": "Scores and system descriptions are due by 23:59 Anywhere on Earth (AoE). The organizers list version 1.1 of the evaluation plan for the English and multilingual tracks. Interspeech papers follow the conference’s separate deadlines and time-zone rules.",
+    "details": "Scores and system descriptions are due by 23:59 Anywhere on Earth (AoE). The organizers list version 1.2 of the evaluation plan for the English and multilingual tracks. Interspeech papers follow the conference’s separate deadlines and time-zone rules.",
     "verified": true,
-    "reviewed": "2026-12-23"
+    "reviewed": "2026-12-25"
   },
   {
     "start": "2027-03-31",
@@ -94,9 +94,9 @@
     "title": "Acoustic Interference — Yanyun Wang",
     "sig": "SIG-SPSC",
     "url": "https://www.spsc-sig.org/webinar",
-    "details": "The organizer’s page checked by AI 4 Dec 2026 lists Yanyun Wang’s 21 Oct 2026 session under Past webinars. Its entry retains registration and paper links; no recording link is provided.",
+    "details": "The organizer lists Yanyun Wang’s 21 Oct 2026 talk on acoustic interference under Past webinars and provides links to the recording and paper.",
     "verified": true,
-    "reviewed": "2026-12-04"
+    "reviewed": "2026-12-25"
   },
   {
     "start": "2026-10-21",
@@ -603,5 +603,38 @@
     "url": "https://sites.google.com/view/aisv2027/iscrizioni-e-scadenze-registration-and-important-dates",
     "verified": true,
     "reviewed": "2026-12-23"
+  },
+  {
+    "sig": "SIG-SPSC",
+    "title": "SPSC Webinar — Mercel Vubangsi",
+    "start": "2027-01-14",
+    "end": null,
+    "displayDate": "14 Jan 2027 (15:00 CET)",
+    "details": "Mercel Vubangsi will present a prototype that checks both the caller’s voice and the words they use for signs of a scam. The webinar is free and open to non-members. Register on the webinar page to receive the session link.",
+    "url": "https://www.spsc-sig.org/webinar",
+    "verified": true,
+    "reviewed": "2026-12-25"
+  },
+  {
+    "sig": "SynSIG",
+    "title": "SSW14 — camera-ready paper deadline",
+    "start": "2027-07-04",
+    "end": null,
+    "displayDate": "4 Jul 2027 (23:59 AoE)",
+    "details": "Final versions of accepted Speech Synthesis Workshop papers are due by 23:59 Anywhere on Earth. The organizers will notify authors and open registration on 21 Jun.",
+    "url": "https://nilc-nlp.github.io/ssw-2027/calls.html",
+    "verified": true,
+    "reviewed": "2026-12-25"
+  },
+  {
+    "sig": "SynSIG",
+    "title": "Blizzard Challenge 2027 — workshop submission deadline",
+    "start": "2027-07-21",
+    "end": null,
+    "displayDate": "21 Jul 2027 (23:59 AoE)",
+    "details": "Workshop submissions are due by 23:59 Anywhere on Earth. The organizers will notify authors on 1 Aug and require camera-ready versions by 16 Aug. The separate deadline for submitting systems is 12 Apr.",
+    "url": "https://nilc-nlp.github.io/ssw-2027/blizzard-challenge.html",
+    "verified": true,
+    "reviewed": "2026-12-25"
   }
 ]
