@@ -457,9 +457,9 @@
     "title": "DiSS 2027 — 13th Workshop on Disfluency in Spontaneous Speech",
     "sig": "AISV",
     "url": "https://labalps.github.io/events/DiSS2027/",
-    "details": "This AISV-sponsored workshop takes place in room C3.06 on the main campus of the Free University of Bozen-Bolzano, Italy. General registration closes on 10 Jan 2027. The organizers announced three ISCA grants for students and early-career researchers. The registration page gives no grant application deadline.",
+    "details": "This AISV-sponsored workshop takes place in room C3.06 on the main campus of the Free University of Bozen-Bolzano, Italy. The general registration deadline is unconfirmed: the workshop homepage lists 10 Jan 2027, while the Call for Papers lists 15 Jan 2027. The organizers announced three ISCA grants for students and early-career researchers. The registration page gives no grant application deadline.",
     "verified": true,
-    "reviewed": "2026-12-23"
+    "reviewed": "2026-12-25"
   },
   {
     "sig": "AISV",
@@ -477,11 +477,11 @@
     "title": "DiSS 2027 — general registration deadline",
     "start": "2027-01-10",
     "end": null,
-    "displayDate": "10 Jan 2027",
-    "details": "General registration closes on 10 Jan 2027 for the 4–5 Feb workshop at the Free University of Bozen-Bolzano, Italy. The organizers set a separate author registration deadline of 21 Dec 2026. The call lists no cutoff time or time zone.",
+    "displayDate": "Jan 2027 — date to be confirmed",
+    "details": "Official sources disagree: the workshop homepage lists 10 Jan 2027, while the Call for Papers lists 15 Jan 2027. The registration page gives no deadline, and no explicit extension notice was found. Confirm the general registration deadline with the organizers before making plans. The workshop takes place on 4–5 Feb 2027 at the Free University of Bozen-Bolzano, Italy; the separate author registration deadline was 21 Dec 2026.",
     "url": "https://labalps.github.io/events/DiSS2027/Callforpapers/",
-    "verified": true,
-    "reviewed": "2026-12-23"
+    "verified": false,
+    "reviewed": "2026-12-25"
   },
   {
     "start": "2027-04-30",
