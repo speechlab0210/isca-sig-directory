@@ -6,9 +6,9 @@
     "title": "Second VoicePrivacy Attacker Challenge — scores and system descriptions due",
     "sig": "SIG-SPSC",
     "url": "https://www.voiceprivacychallenge.org/attacker2027/",
-    "details": "Scores and system descriptions are due by 23:59 Anywhere on Earth (AoE). The organizers list version 1.2 of the evaluation plan for the English and multilingual tracks. Interspeech papers follow the conference’s separate deadlines and time-zone rules.",
+    "details": "Scores and system descriptions are due by 23:59 Anywhere on Earth (AoE). Under evaluation plan v1.2, teams may choose which systems to evaluate. For a multilingual ranking, each selected system needs results in French, Spanish, English and German. Interspeech papers follow the conference’s separate deadlines and time-zone rules.",
     "verified": true,
-    "reviewed": "2026-12-25"
+    "reviewed": "2026-12-27"
   },
   {
     "start": "2027-03-31",
@@ -435,9 +435,9 @@
     "title": "AISV 2027 — online registration deadline",
     "sig": "AISV",
     "url": "https://sites.google.com/view/aisv2027/iscrizioni-e-scadenze-registration-and-important-dates",
-    "details": "Online registration runs from 1 Jan through 21 Feb 2027 on the AISV website. The organizer also allows on-site registration at the conference with a supplement. Conference: 24–26 Feb 2027, Macerata. No cutoff time or time zone is specified.",
+    "details": "Online registration for the 24–26 Feb conference in Macerata runs from 1 Jan through 21 Feb 2027. On-site registration at the start of the conference costs an extra €25. The organizers accept payment by bank transfer only and give no online cutoff time or time zone.",
     "verified": true,
-    "reviewed": "2026-11-07"
+    "reviewed": "2026-12-27"
   },
   {
     "start": "2026-11-20",
@@ -511,10 +511,10 @@
     "start": "2027-06-09",
     "end": null,
     "displayDate": "9 Jun 2027 (Pacific Time)",
-    "details": "Initial paper submission deadline for the 11th Workshop on Speech and Language Technology in Education. The organizer lists a separate final paper submission deadline of 15 June; the submission portal is still to be announced.",
+    "details": "Use the Interspeech 2027 template and include author names. Full papers may use up to five pages, with page five reserved for references and acknowledgments. Short papers may use up to two pages including references. The final submission deadline is 15 June. The organizers have yet to announce the submission portal.",
     "url": "https://sites.google.com/view/slate-2027/important-dates",
     "verified": true,
-    "reviewed": "2026-12-08"
+    "reviewed": "2026-12-27"
   },
   {
     "sig": "SLaTE",
@@ -522,10 +522,10 @@
     "start": "2027-06-15",
     "end": null,
     "displayDate": "15 Jun 2027 (Pacific Time)",
-    "details": "Final paper submission deadline for SLaTE 2027. The organizer lists 9 June for initial paper submission; the submission portal is still to be announced.",
+    "details": "The initial submission deadline is 9 June and the final deadline is 15 June, both in Pacific Time. At least one author of each accepted paper must register and present at the workshop. The organizers have yet to announce the submission portal.",
     "url": "https://sites.google.com/view/slate-2027/important-dates",
     "verified": true,
-    "reviewed": "2026-12-08"
+    "reviewed": "2026-12-27"
   },
   {
     "sig": "SLaTE",
@@ -636,5 +636,27 @@
     "url": "https://nilc-nlp.github.io/ssw-2027/blizzard-challenge.html",
     "verified": true,
     "reviewed": "2026-12-25"
+  },
+  {
+    "sig": "AISV",
+    "title": "AISV 2027 — online registration opens",
+    "start": "2027-01-01",
+    "end": null,
+    "displayDate": "1 Jan 2027",
+    "details": "Registration for the Macerata conference opens on the AISV website and runs through 21 Feb. The conference fee is €75 for all participants. Separate AISV registration is mandatory, with a fee waiver for students and doctoral candidates without a scholarship.",
+    "url": "https://sites.google.com/view/aisv2027/iscrizioni-e-scadenze-registration-and-important-dates",
+    "verified": true,
+    "reviewed": "2026-12-27"
+  },
+  {
+    "sig": "SIG-SPSC",
+    "title": "Second VoicePrivacy Attacker Challenge — ranking announcement",
+    "start": "2027-04-30",
+    "end": null,
+    "displayDate": "30 Apr 2027",
+    "details": "The organizers will publish an official ranking for each anonymization system. A lower equal error rate means more reliable speaker recognition. The overall ranking for each track is unofficial.",
+    "url": "https://www.voiceprivacychallenge.org/attacker2027/",
+    "verified": true,
+    "reviewed": "2026-12-27"
   }
 ]

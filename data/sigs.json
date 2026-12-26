@@ -184,7 +184,7 @@
       "videos": [],
       "hasRec": false,
       "activeSeries": false,
-      "contentReviewed": "2026-12-20"
+      "contentReviewed": "2026-12-27"
     },
     {
       "acronym": "SIGUL",
@@ -734,7 +734,7 @@
       ],
       "hasRec": true,
       "activeSeries": true,
-      "contentReviewed": "2026-12-20"
+      "contentReviewed": "2026-12-27"
     },
     {
       "acronym": "SIGML",
@@ -1130,7 +1130,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-20"
+      "contentReviewed": "2026-12-27"
     },
     {
       "acronym": "SIG-SPSC",
@@ -1160,9 +1160,9 @@
           "name": "VoicePrivacy Challenge (voice anonymization; workshop co-held with SPSC Symposium)",
           "type": "challenge",
           "cadence": "roughly biennial (2020, 2022, 2024, 2026)",
-          "last": "The VoicePrivacy 2026 workshop was held on 26 Sep 2026 in Sydney; results and system descriptions remain available. The Second VoicePrivacy Attacker Challenge at Interspeech 2027 evaluates attacks on the 2026 anonymization systems in English and multilingual tracks. Challenge scores and system descriptions are due 16 Feb 2027 at 23:59 Anywhere on Earth (AoE).",
+          "last": "Results and system descriptions from the 26 Sep 2026 workshop in Sydney are available. In the Second VoicePrivacy Attacker Challenge at Interspeech 2027, teams can choose which anonymization systems to evaluate in the English and multilingual tracks. Organizers rank submissions separately for each system and exclude teams from the ranking for any system a team member helped develop. Scores and system descriptions are due on 16 Feb 2027 at 23:59 Anywhere on Earth (AoE).",
           "url": "https://www.voiceprivacychallenge.org/",
-          "reviewed": "2026-12-16"
+          "reviewed": "2026-12-27"
         },
         {
           "name": "ASVspoof Challenge (Automatic Speaker Verification Spoofing and Countermeasures; affiliated with SIG)",
