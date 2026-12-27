@@ -235,9 +235,9 @@
           "name": "SIGUL mailing list (sigul@list.elra.info) — active CFP/announcement channel",
           "type": "other",
           "cadence": "ongoing",
-          "last": "The public mailing-list archive reports four discussions in the past 30 days, checked 1 Nov 2026. Follow the archive for individual announcements.",
+          "last": "Browse the public archive by month for calls for papers and participation. The activity summary covers the past 30 days.",
           "url": "https://list.elra.info/mailman3/hyperkitty/list/sigul@list.elra.info/",
-          "reviewed": "2026-11-01"
+          "reviewed": "2026-12-28"
         },
         {
           "name": "Workshop proceedings in ACL Anthology (SIGUL venue)",
@@ -290,7 +290,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-21"
+      "contentReviewed": "2026-12-28"
     },
     {
       "acronym": "SpLC",
@@ -836,7 +836,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-21"
+      "contentReviewed": "2026-12-28"
     },
     {
       "acronym": "SLPAT",
@@ -1298,11 +1298,18 @@
           "kind": "youtube-video",
           "what": "The official webinar index lists this recording under Past webinars for 7 Oct 2026 and links the same video on the SPSC Webinar channel.",
           "reviewed": "2026-11-05"
+        },
+        {
+          "title": "Yanyun Wang — Acoustic Interference (SPSC webinar, 21 Oct 2026)",
+          "url": "https://youtu.be/amm3c7-ONbE",
+          "kind": "youtube-video",
+          "what": "The SPSC Webinar channel hosts this 52-minute talk on acoustic interference in large audio language models.",
+          "reviewed": "2026-12-28"
         }
       ],
       "hasRec": true,
       "activeSeries": true,
-      "contentReviewed": "2026-12-15"
+      "contentReviewed": "2026-12-28"
     },
     {
       "acronym": "SIG-SLT",
@@ -1824,7 +1831,7 @@
       "videos": [],
       "hasRec": false,
       "activeSeries": false,
-      "contentReviewed": "2026-12-15"
+      "contentReviewed": "2026-12-28"
     },
     {
       "acronym": "SIG-ILSP",

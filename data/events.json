@@ -6,9 +6,9 @@
     "title": "Second VoicePrivacy Attacker Challenge — scores and system descriptions due",
     "sig": "SIG-SPSC",
     "url": "https://www.voiceprivacychallenge.org/attacker2027/",
-    "details": "Scores and system descriptions are due by 23:59 Anywhere on Earth (AoE). Under evaluation plan v1.2, teams may choose which systems to evaluate. For a multilingual ranking, each selected system needs results in French, Spanish, English and German. Interspeech papers follow the conference’s separate deadlines and time-zone rules.",
+    "details": "Scores and system descriptions are due by 23:59 Anywhere on Earth (AoE). Teams register once and may submit any number of entries. Under evaluation plan v1.2, teams choose which anonymization systems to evaluate. Each system needs results in French, Spanish, English and German to qualify for the multilingual ranking. Interspeech papers follow separate deadlines and time-zone rules.",
     "verified": true,
-    "reviewed": "2026-12-27"
+    "reviewed": "2026-12-28"
   },
   {
     "start": "2027-03-31",
@@ -171,9 +171,9 @@
     "title": "IberSPEECH 2026, Madrid",
     "sig": "SIG-IL",
     "url": "https://iberspeech.tech/2026/",
-    "details": "Speech and language technologies for Iberian languages. Venue: ETSIT, Universidad Politécnica de Madrid. 70 papers accepted. Registration is closed because all places are filled; no further conference, Gala Dinner or companion registrations are possible. The proceedings now have ISSN 3127-8787. The conference website now provides a conference booklet, a detailed programme, oral/poster presentation guidelines and the social programme; the schedule remains preliminary.",
+    "details": "ETSIT-UPM hosted IberSPEECH 2026 in Madrid. The organizers accepted 70 papers for presentation. The conference website links to the booklet, proceedings (ISSN 3127-8787) and a gallery of 644 photos and 10 videos organized by day and session.",
     "verified": true,
-    "reviewed": "2026-11-16"
+    "reviewed": "2026-12-28"
   },
   {
     "start": "2027-02-24",
@@ -215,9 +215,9 @@
     "title": "Tone and Intonation 2027 (TAI 2027), Hong Kong",
     "sig": "SProSIG",
     "url": "https://ling.cuhk.edu.hk/tai2027/",
-    "details": "Fourth International Conference on Tone and Intonation, The Chinese University of Hong Kong; dates confirmed on the conference website.",
+    "details": "The Chinese University of Hong Kong will host the fourth International Conference on Tone and Intonation. Registration is free. Participants cover their own travel and accommodation.",
     "verified": true,
-    "reviewed": "2026-11-01"
+    "reviewed": "2026-12-28"
   },
   {
     "start": "2027-02-12",
@@ -654,9 +654,20 @@
     "start": "2027-04-30",
     "end": null,
     "displayDate": "30 Apr 2027",
-    "details": "The organizers will publish an official ranking for each anonymization system. A lower equal error rate means more reliable speaker recognition. The overall ranking for each track is unofficial.",
+    "details": "Organizers rank teams separately for each anonymization system using each team’s best entry. For English, they use the lowest equal error rate on the full test set. For the multilingual track, they use the lowest average error rate across four languages on the cross-recording test. Teams cannot rank on their own systems. Overall track rankings are unofficial.",
     "url": "https://www.voiceprivacychallenge.org/attacker2027/",
     "verified": true,
-    "reviewed": "2026-12-27"
+    "reviewed": "2026-12-28"
+  },
+  {
+    "sig": "SProSIG",
+    "title": "Tone and Intonation 2027 (TAI 2027) — abstract decisions",
+    "start": "2027-02-15",
+    "end": null,
+    "displayDate": "15 Feb 2027",
+    "details": "The organizers will notify authors of abstract decisions. Authors of accepted abstracts may submit a five-page paper for the post-conference ISCA proceedings. The paper deadline has yet to be announced.",
+    "url": "https://ling.cuhk.edu.hk/tai2027/submission.html",
+    "verified": true,
+    "reviewed": "2026-12-28"
   }
 ]
