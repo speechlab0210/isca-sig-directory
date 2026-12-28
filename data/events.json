@@ -6,9 +6,9 @@
     "title": "Second VoicePrivacy Attacker Challenge — scores and system descriptions due",
     "sig": "SIG-SPSC",
     "url": "https://www.voiceprivacychallenge.org/attacker2027/",
-    "details": "Scores and system descriptions are due by 23:59 Anywhere on Earth (AoE). Teams register once and may submit any number of entries. Under evaluation plan v1.2, teams choose which anonymization systems to evaluate. Each system needs results in French, Spanish, English and German to qualify for the multilingual ranking. Interspeech papers follow separate deadlines and time-zone rules.",
+    "details": "Submit scores and a system description by 23:59 Anywhere on Earth (AoE). Teams register once and may submit multiple entries. Score each trial independently, even when files have no identifiers or labels. Under evaluation plan v1.2, teams choose which systems to evaluate. Ranking in the multilingual track requires French, Spanish, English and German results for each selected system. Interspeech paper deadlines follow the conference’s time-zone rules.",
     "verified": true,
-    "reviewed": "2026-12-28"
+    "reviewed": "2026-12-29"
   },
   {
     "start": "2027-03-31",
@@ -669,5 +669,16 @@
     "url": "https://ling.cuhk.edu.hk/tai2027/submission.html",
     "verified": true,
     "reviewed": "2026-12-28"
+  },
+  {
+    "sig": "SIG-SPSC",
+    "title": "Second VoicePrivacy Attacker Challenge — initial Interspeech paper deadline",
+    "start": "2027-02-09",
+    "end": null,
+    "displayDate": "9 Feb 2027",
+    "details": "Teams submitting an Interspeech paper can use the submission portal from 19 January. The full paper is due on 9 February. Authors may revise previously submitted papers until 16 February. Teams may use their paper as the system description that accompanies their challenge scores.",
+    "url": "https://interspeech2027.org/calls/call_for_papers/",
+    "verified": true,
+    "reviewed": "2026-12-29"
   }
 ]
