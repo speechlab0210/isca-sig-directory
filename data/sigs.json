@@ -451,6 +451,14 @@
           "cadence": null,
           "last": null,
           "url": null
+        },
+        {
+          "name": "Speech Prosody 2026 proceedings in the ISCA Archive",
+          "type": "other",
+          "cadence": "2026 proceedings",
+          "last": "Browse papers from Philadelphia by session, including multimodal prosody, language acquisition and conversational prosody. The four poster sessions cover topics from tone and intonation to clinical prosody.",
+          "url": "https://www.isca-archive.org/speechprosody_2026/index.html",
+          "reviewed": "2026-12-30"
         }
       ],
       "series": [
@@ -987,7 +995,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-23"
+      "contentReviewed": "2026-12-30"
     },
     {
       "acronym": "SIG-CHILD",
@@ -1460,8 +1468,9 @@
           "name": "Tutorials at ISCSLP (dedicated tutorial day)",
           "type": "other",
           "cadence": "with each biennial ISCSLP",
-          "last": "ISCSLP 2026 tutorial day Nov 17, 2026; ISCSLP 2022 tutorials were recorded and are on YouTube",
-          "url": "https://iscslp.org/2026/CallForTutorials"
+          "last": "The 17 November 2026 programme at Sains@USM in Penang covered early childhood recordings, speech enhancement with distributed microphone arrays, audio deepfake mitigation and evaluation of Chinese speech generation. The 2022 archive offers tutorial slides and videos.",
+          "url": "https://iscslp.org/2026/tutorials",
+          "reviewed": "2026-12-30"
         },
         {
           "name": "SIG-CSLP Gatherings (informal member meetups at major speech conferences)",
@@ -1537,7 +1546,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-23"
+      "contentReviewed": "2026-12-30"
     },
     {
       "acronym": "AFCP",
@@ -1939,7 +1948,8 @@
           "type": "workshop",
           "cadence": "biennial (odd years: 2017, 2019, 2021, 2023, 2025)",
           "last": "AR3-2025, 11th edition, June 30 – July 1, 2025, St. Petersburg State University",
-          "url": "https://pureportal.spbu.ru/files/149188633/_2025.pdf"
+          "url": "https://phil.spbu.ru/tpost/tgfcpxcyc1-30-iyunya1-iyulya-2025-goda",
+          "reviewed": "2026-12-30"
         },
         {
           "name": "Phonetics section of the annual International Philological Conference, St. Petersburg State University (ISCA-supported in 2008; listed in SIGRU's 2025 report to ISCA)",

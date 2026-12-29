@@ -258,10 +258,10 @@
     "displayDate": "17–18 Sep 2026",
     "title": "HSCR 2026 — 8th International Workshop on the History of Speech Communication Research",
     "sig": "SIG-HIST",
-    "url": "https://8iwhscr.uevora.pt/",
-    "details": "Faculty of Arts and Humanities, University of Coimbra, Portugal; closed with the SIG-HIST business meeting.",
+    "url": "https://8iwhscr.uevora.pt/index.php/program/",
+    "details": "The University of Coimbra’s Faculty of Arts and Humanities hosted the workshop. The programme lists keynotes by Bernd Möbius on Werner Meyer-Eppler’s role in speech research and Ana Simões on the international history of Coimbra’s experimental phonetics laboratory. It closes with the SIG-HIST business meeting.",
     "verified": true,
-    "reviewed": "2026-10-03"
+    "reviewed": "2026-12-30"
   },
   {
     "start": "2026-11-16",
@@ -270,9 +270,9 @@
     "title": "SIG-CSLP Assembly at ISCSLP 2026",
     "sig": "SIG-CSLP",
     "url": "https://iscslp.org/2026/program",
-    "details": "SIG-CSLP Assembly / Closing Ceremony, 16 Nov 2026, 16:30–17:30, Pinang Ballroom, Level 3, JEN Penang. Follow the organizer’s programme for subsequent changes.",
+    "details": "The SIG-CSLP assembly shared the 16:30–17:30 closing slot in the Pinang Ballroom on Level 3 of JEN Penang. The programme book lists papers by session.",
     "verified": true,
-    "reviewed": "2026-11-15"
+    "reviewed": "2026-12-30"
   },
   {
     "start": "2026-11-01",
@@ -413,9 +413,9 @@
     "title": "LV International Philological Conference — abstract submission deadline",
     "sig": "SIGRU",
     "url": "https://conference-spbu.ru/en/conference/57/",
-    "details": "St. Petersburg State University accepts abstracts from 30 Oct 2026 through 10 Jan 2027 and states that it will not extend the deadline. Decisions are due by 16 Feb. The conference runs from 23 to 29 Mar 2027 in Russian, English and French. The call gives no cutoff time or time zone.",
+    "details": "Submit a Word file through St. Petersburg State University’s registration forms from 30 October 2026 through 10 January 2027. The university will not extend the deadline. Abstracts must be 3,000–4,000 characters including spaces, in Russian, English or French. The committee will email decisions by 16 February. The conference runs from 23 to 29 March 2027. The call specifies no cutoff time or time zone.",
     "verified": true,
-    "reviewed": "2026-12-23"
+    "reviewed": "2026-12-30"
   },
   {
     "start": "2026-12-15",
@@ -680,5 +680,16 @@
     "url": "https://interspeech2027.org/calls/call_for_papers/",
     "verified": true,
     "reviewed": "2026-12-29"
+  },
+  {
+    "sig": "SIGRU",
+    "title": "LV International Philological Conference — abstract decisions",
+    "start": "2027-02-16",
+    "end": null,
+    "displayDate": "By 16 Feb 2027",
+    "details": "The programme committee will email authors by this date to confirm whether their talks are on the programme. The conference runs from 23 to 29 March at St. Petersburg State University and includes a Phonetics and Phonosemantics section.",
+    "url": "https://conference-spbu.ru/en/conference/57/",
+    "verified": true,
+    "reviewed": "2026-12-30"
   }
 ]
