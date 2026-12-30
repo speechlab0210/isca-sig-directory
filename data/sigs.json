@@ -122,7 +122,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-25"
+      "contentReviewed": "2026-12-31"
     },
     {
       "acronym": "AVISA",
@@ -580,6 +580,14 @@
           "cadence": "ongoing",
           "last": null,
           "url": "https://list.sigdial.org/register"
+        },
+        {
+          "name": "SIGDIAL 2026 proceedings in the ACL Anthology",
+          "type": "other",
+          "cadence": "2026 proceedings",
+          "last": "The Atlanta proceedings include papers on predicting when speakers take turns, how dialogue partners establish shared understanding and how people request clarification. The anthology provides abstracts, individual papers and the complete volume.",
+          "url": "https://aclanthology.org/events/sigdial-2026/",
+          "reviewed": "2026-12-31"
         }
       ],
       "series": [],
@@ -653,7 +661,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-25"
+      "contentReviewed": "2026-12-31"
     },
     {
       "acronym": "SLaTE",
@@ -1022,10 +1030,10 @@
         {
           "name": "Interspeech special sessions on children's speech",
           "type": "special-session",
-          "cadence": "roughly annual, 2019-2025 per the ISCA SIG page",
-          "last": "Interspeech 2025, Rotterdam: Connecting Speech Science and Speech Technology for Children's Speech. The session page also documents earlier editions in 2023 and 2024.",
+          "cadence": "Recurring special sessions since 2019",
+          "last": "CHILDSPACE at Interspeech 2026 in Sydney focused on speech in children’s everyday environments. The 2025 session page links to the earlier programmes in Dublin (2023) and Kos (2024).",
           "url": "https://sites.google.com/view/sciencetech4childspeech-is25",
-          "reviewed": "2026-11-01"
+          "reviewed": "2026-12-31"
         },
         {
           "name": "LTLT - Language Teaching, Learning and Technology workshops",
@@ -1053,7 +1061,7 @@
       "videos": [],
       "hasRec": false,
       "activeSeries": false,
-      "contentReviewed": "2026-12-25"
+      "contentReviewed": "2026-12-31"
     },
     {
       "acronym": "SIG-RoSP",
@@ -1574,9 +1582,9 @@
           "name": "Les séminaires de l'AFCP (one-day thematic scientific seminars)",
           "type": "workshop",
           "cadence": "irregular (editions in 1998, 2003, 2007x2, 2011, 2021, 2023, 2026)",
-          "last": "AFCP study day 'Constituer, enrichir et exploiter les données de parole' (talks, round tables and hands-on workshops), Université Sorbonne Nouvelle, Paris, 11 Sep 2026; previous: joint AFIA-TLH / AFCP day, Avignon, 11 Dec 2023. The 2026 AFCP report announces a study day on 'Data Augmentation and Generation: Speech and RAG' in Toulouse in December 2026; no exact day is given.",
+          "last": "AFCP study day 'Constituer, enrichir et exploiter les données de parole' (talks, round tables and hands-on workshops), Université Sorbonne Nouvelle, Paris, 11 Sep 2026; previous: joint AFIA-TLH / AFCP day, Avignon, 11 Dec 2023. AFCP, AFIA’s TLH group and GDR-TAL’s RAG group scheduled a study day on speech data augmentation and retrieval-augmented generation for 4 December 2026 at the Rangueil campus in Toulouse.",
           "url": "https://www.afcp-parole.org/category/animations-scientifiques/les-seminaires-de-lafcp/",
-          "reviewed": "2026-11-20"
+          "reviewed": "2026-12-31"
         },
         {
           "name": "Présente Tes Recherches (PTR) — JCeP online research-presentation series",

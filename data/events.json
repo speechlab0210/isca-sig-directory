@@ -27,10 +27,10 @@
     "displayDate": "3–4 Sep 2026",
     "title": "SemDial 2026 “LuffDial”",
     "sig": "SIGdial",
-    "url": "https://semdial2026.github.io/",
-    "details": "30th Workshop on the Semantics and Pragmatics of Dialogue, Loughborough University, UK",
+    "url": "https://semdial2026.github.io/program/",
+    "details": "Loughborough University hosted the 30th Workshop on the Semantics and Pragmatics of Dialogue. The programme includes keynotes by Mark Dingemanse on the interactional foundations of large language models and Sophie Scott on why researchers study laughter.",
     "verified": true,
-    "reviewed": "2026-10-03"
+    "reviewed": "2026-12-31"
   },
   {
     "start": "2026-09-04",
@@ -237,9 +237,9 @@
     "title": "SSW14 — paper submission deadline",
     "sig": "SynSIG",
     "url": "https://nilc-nlp.github.io/ssw-2027/calls.html",
-    "details": "Final paper submission; the submission system opens 30 Jan 2027. Deadlines are 23:59 AoE.",
+    "details": "Submit an anonymized PDF by 23:59 Anywhere on Earth. Regular papers allow four pages of main text and long papers allow eight. Both formats permit two extra pages only for references, acknowledgments and disclosures of generative AI use. The portal opens on 30 January.",
     "verified": true,
-    "reviewed": "2026-10-03"
+    "reviewed": "2026-12-31"
   },
   {
     "start": "2026-10-31",
@@ -691,5 +691,60 @@
     "url": "https://conference-spbu.ru/en/conference/57/",
     "verified": true,
     "reviewed": "2026-12-30"
+  },
+  {
+    "sig": "SynSIG",
+    "title": "SSW14 — paper submissions open",
+    "start": "2027-01-30",
+    "end": null,
+    "displayDate": "30 Jan 2027",
+    "details": "The Speech Synthesis Workshop opens its submission system. Use the Interspeech 2027 paper kit and submit an anonymized PDF in English. Abstracts may contain up to 1,000 characters, including spaces. Papers are due on 1 April at 23:59 Anywhere on Earth.",
+    "url": "https://nilc-nlp.github.io/ssw-2027/calls.html",
+    "verified": true,
+    "reviewed": "2026-12-31"
+  },
+  {
+    "sig": "SynSIG",
+    "title": "Blizzard Challenge 2027 — test data release",
+    "start": "2027-03-01",
+    "end": null,
+    "displayDate": "1 Mar 2027",
+    "details": "Teams receive test data for the two Portuguese speech synthesis tasks. Both tasks use speakers absent from the roughly 790 hours of training speech. Systems are due on 12 April at 23:59 Anywhere on Earth.",
+    "url": "https://nilc-nlp.github.io/ssw-2027/blizzard-challenge.html",
+    "verified": true,
+    "reviewed": "2026-12-31"
+  },
+  {
+    "sig": "SynSIG",
+    "title": "SSW14 — author notifications and registration opening",
+    "start": "2027-06-21",
+    "end": null,
+    "displayDate": "21 Jun 2027",
+    "details": "The organizers will notify authors and open registration for the Speech Synthesis Workshop in Maceió. Authors of accepted papers must submit their final versions by 4 July at 23:59 Anywhere on Earth.",
+    "url": "https://nilc-nlp.github.io/ssw-2027/calls.html",
+    "verified": true,
+    "reviewed": "2026-12-31"
+  },
+  {
+    "sig": "SIG-CHILD",
+    "title": "CHILDSPACE — Interspeech 2026 special session",
+    "start": "2026-09-30",
+    "end": null,
+    "displayDate": "30 Sep 2026",
+    "details": "The Sydney programme lists session Area14-6 from 14:00 to 16:00 in room C3.6. Topics include parent–child turn-taking, infant vocalizations and ways to analyse overlapping speech in everyday recordings.",
+    "url": "https://sites.google.com/view/childspace-interspeech-2026/home",
+    "verified": true,
+    "reviewed": "2026-12-31"
+  },
+  {
+    "sig": "AFCP",
+    "title": "AFCP study day on speech data augmentation and retrieval-augmented generation",
+    "start": "2026-12-04",
+    "end": null,
+    "displayDate": "4 Dec 2026",
+    "details": "AFCP, AFIA’s TLH group and GDR-TAL’s RAG group scheduled this meeting at the Rangueil campus in Toulouse. The call invited work on speech synthesis, noisy or scarce speech data and retrieval-augmented generation for speech.",
+    "url": "https://gdr-tal.cnrs.fr/journee-augmentation-et-generation-de-donnees-parole-et-rag/",
+    "verified": true,
+    "reviewed": "2026-12-31"
   }
 ]
