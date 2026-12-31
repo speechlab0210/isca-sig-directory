@@ -1,5 +1,9 @@
 [
   {
+    "date": "2027-01-01",
+    "text": "Added dates for Studi AISV reviews, SLaTE paper decisions and CHiME-9 special issue acceptance. Clarified AISV fees and CHiME-10 tasks, added the Barcelona workshop programme and updated the AVSP, SLaTE and CHiME proceedings listings."
+  },
+  {
     "date": "2026-12-31",
     "text": "Added SSW14 submission and registration dates, page limits and the Blizzard Challenge test data release. Added CHILDSPACE and the Toulouse AFCP study day to the calendar and linked the SIGDIAL proceedings and SemDial programme."
   },

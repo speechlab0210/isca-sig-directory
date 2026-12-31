@@ -325,9 +325,9 @@
     "title": "CHiME-10 challenge opens",
     "sig": "SIG-RoSP",
     "url": "https://www.chimechallenge.org/challenges/chime10/dates",
-    "details": "Three tasks: ECHI-2, URGENT and SG-TSE. Submission deadline Aug–Sep 2027 (TBC); results at a CHiME 2027 workshop planned for December 2027 (TBC).",
+    "details": "ECHI-2 uses smart glasses to help people follow conversations in noise. URGENT combines speech enhancement, target speaker extraction and echo cancellation. SG-TSE isolates the voice of the wearer or a chosen conversation partner. Submissions are due in August or September 2027, with a workshop planned for December. Exact dates are pending.",
     "verified": true,
-    "reviewed": "2026-10-03"
+    "reviewed": "2027-01-01"
   },
   {
     "start": "2026-09-11",
@@ -643,10 +643,10 @@
     "start": "2027-01-01",
     "end": null,
     "displayDate": "1 Jan 2027",
-    "details": "Registration for the Macerata conference opens on the AISV website and runs through 21 Feb. The conference fee is €75 for all participants. Separate AISV registration is mandatory, with a fee waiver for students and doctoral candidates without a scholarship.",
+    "details": "Online registration runs from 1 January through 21 February. Everyone pays €75 for the Macerata conference. Separate AISV registration is mandatory. It costs €50 for permanent faculty, research fellows and doctoral students with a scholarship. Students and doctoral candidates without a scholarship pay only the conference fee.",
     "url": "https://sites.google.com/view/aisv2027/iscrizioni-e-scadenze-registration-and-important-dates",
     "verified": true,
-    "reviewed": "2026-12-27"
+    "reviewed": "2027-01-01"
   },
   {
     "sig": "SIG-SPSC",
@@ -746,5 +746,49 @@
     "url": "https://gdr-tal.cnrs.fr/journee-augmentation-et-generation-de-donnees-parole-et-rag/",
     "verified": true,
     "reviewed": "2026-12-31"
+  },
+  {
+    "sig": "AISV",
+    "title": "Studi AISV — peer review results for the 2027 conference volume",
+    "start": "2027-07-01",
+    "end": null,
+    "displayDate": "1 Jul 2027",
+    "details": "Authors who submit a paper for the optional Macerata conference volume by 30 April can expect review results on 1 July. Revised papers are due on 1 September.",
+    "url": "https://sites.google.com/view/aisv2027/iscrizioni-e-scadenze-registration-and-important-dates",
+    "verified": true,
+    "reviewed": "2027-01-01"
+  },
+  {
+    "sig": "SLaTE",
+    "title": "SLaTE 2027 — paper decisions",
+    "start": "2027-07-09",
+    "end": null,
+    "displayDate": "9 Jul 2027 (Pacific Time)",
+    "details": "The organizers will send decisions on 9 July. Final versions are due on 19 July. At least one author of each accepted paper must register and present at the workshop.",
+    "url": "https://sites.google.com/view/slate-2027/important-dates",
+    "verified": true,
+    "reviewed": "2027-01-01"
+  },
+  {
+    "sig": "SIG-RoSP",
+    "title": "CHiME-9 special issue — acceptance deadline",
+    "start": "2027-10-01",
+    "end": null,
+    "displayDate": "1 Oct 2027",
+    "details": "The CHiME schedule lists 1 November 2027 as the expected publication date. The acceptance deadline applies to papers submitted by 1 December 2026.",
+    "url": "https://www.chimechallenge.org/current/dates",
+    "verified": true,
+    "reviewed": "2027-01-01"
+  },
+  {
+    "sig": "SIG-RoSP",
+    "title": "Joint HSCMA and CHiME 2026 workshop, Barcelona",
+    "start": "2026-05-04",
+    "end": null,
+    "displayDate": "4 May 2026",
+    "details": "The workshop presented CHiME-9 results alongside research on microphone arrays and speech enhancement. The programme links to system papers and lists Shyam Gollakota’s keynote on helping listeners focus on sounds in real time.",
+    "url": "https://sites.google.com/view/hscmachime2026/program",
+    "verified": true,
+    "reviewed": "2027-01-01"
   }
 ]

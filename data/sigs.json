@@ -159,9 +159,9 @@
           "name": "AVSP proceedings archive (papers via ISCA Archive)",
           "type": "other",
           "cadence": null,
-          "last": "AVSP 2026 proceedings, Sydney, 2 October 2026",
+          "last": "The Sydney proceedings from 2 October 2026 include studies of how caregivers pronounce vowels when speaking to infants, how speakers gesture in noise and how hand movements influence where listeners hear word boundaries.",
           "url": "https://www.isca-archive.org/avsp_2026/",
-          "reviewed": "2026-10-28"
+          "reviewed": "2027-01-01"
         },
         {
           "name": "Community channels: mailing list (via sympa/inria), Bluesky @avsp.bsky.social (very active, research-paper digests), X/Twitter @AV_SP",
@@ -184,7 +184,7 @@
       "videos": [],
       "hasRec": false,
       "activeSeries": false,
-      "contentReviewed": "2026-12-27"
+      "contentReviewed": "2027-01-01"
     },
     {
       "acronym": "SIGUL",
@@ -699,8 +699,9 @@
           "name": "Speak & Improve Challenge 2025 (spoken language assessment and feedback; 4 tasks: SGECF, SLA, SGEC, L2 ASR)",
           "type": "challenge",
           "cadence": "one-off (2025)",
-          "last": "special session at SLaTE 2025, August 2025",
-          "url": "https://sites.google.com/view/slate-2025"
+          "last": "Oral Session 3 at SLaTE 2025 in Nijmegen covered the Speak & Improve Challenge. The proceedings include a challenge overview and papers on recognizing and assessing learners’ speech.",
+          "url": "https://www.isca-archive.org/slate_2025/",
+          "reviewed": "2027-01-01"
         },
         {
           "name": "Spoken CALL Shared Task",
@@ -758,7 +759,7 @@
       ],
       "hasRec": true,
       "activeSeries": true,
-      "contentReviewed": "2026-12-27"
+      "contentReviewed": "2027-01-01"
     },
     {
       "acronym": "SIGML",
@@ -1113,6 +1114,14 @@
           "cadence": "irregular",
           "last": "SASB 2024",
           "url": "https://sites.google.com/view/icasspsasb2024"
+        },
+        {
+          "name": "CHiME-9 system papers in the ISCA Archive",
+          "type": "other",
+          "cadence": "2026 proceedings",
+          "last": "The Barcelona proceedings group papers by task. MCoRec asks systems to transcribe simultaneous conversations and group speakers by conversation. ECHI focuses on helping listeners hear their conversation partners in noise.",
+          "url": "https://www.isca-archive.org/chime_2026/",
+          "reviewed": "2027-01-01"
         }
       ],
       "series": [],
@@ -1162,7 +1171,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-27"
+      "contentReviewed": "2027-01-01"
     },
     {
       "acronym": "SIG-SPSC",
@@ -1797,7 +1806,7 @@
       ],
       "hasRec": true,
       "activeSeries": true,
-      "contentReviewed": "2026-12-20"
+      "contentReviewed": "2027-01-01"
     },
     {
       "acronym": "SIG-IL",
