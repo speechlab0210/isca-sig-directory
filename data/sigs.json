@@ -243,8 +243,9 @@
           "name": "Workshop proceedings in ACL Anthology (SIGUL venue)",
           "type": "other",
           "cadence": "per workshop edition",
-          "last": "SIGUL 2026 proceedings (joint workshop with ELE, EURALI and DCLRL at LREC 2026; 32 papers)",
-          "url": "https://aclanthology.org/venues/sigul/"
+          "last": "The joint SIGUL, ELE, EURALI and DCLRL workshop at LREC 2026 published 32 papers. Topics include Fuzhounese translation, spontaneous Persian speech and a speech dataset covering five Kenyan languages.",
+          "url": "https://aclanthology.org/venues/sigul/",
+          "reviewed": "2027-01-02"
         },
         {
           "name": "ISCA-GO community tutorials supported by SIGUL",
@@ -773,15 +774,17 @@
           "name": "SIGML Virtual Seminar Series",
           "type": "webinar-series",
           "cadence": "roughly biweekly when in session (ran Apr-Dec 2021, hiatus 2022-2024, resumed Jul-Nov 2025)",
-          "last": "Charles McGhee (Cambridge), 14 Nov 2025; no 2026 dates listed yet",
-          "url": "https://homepages.inf.ed.ac.uk/htang2/sigml/seminar/index.html"
+          "last": "The latest recording is Charles McGhee’s talk on pronunciation training using articulatory representations (14 Nov 2025). The seminar page lists no upcoming date as of 2 Jan 2027.",
+          "url": "https://homepages.inf.ed.ac.uk/htang2/sigml/seminar/index.html",
+          "reviewed": "2027-01-02"
         },
         {
           "name": "MLSLP - Workshop/Symposium on Machine Learning in Speech and Language Processing",
           "type": "workshop",
           "cadence": "irregular (2011, 2012, 2016, 2017, 2018, 2021), typically colocated with Interspeech or ICML",
-          "last": "MLSLP 2021, 6 Sep 2021, virtual, colocated with Interspeech 2021",
-          "url": "https://homepages.inf.ed.ac.uk/htang2/sigml/mlslp2021/"
+          "last": "MLSLP 2021, 6 Sep 2021, virtual, colocated with Interspeech 2021. The workshop page links to 14 papers, including studies of Ladin phoneme classification and real-time speaker separation.",
+          "url": "https://homepages.inf.ed.ac.uk/htang2/sigml/mlslp2021/",
+          "reviewed": "2027-01-02"
         },
         {
           "name": "SIGML mailing list (isca-sigml Google Group)",
@@ -799,8 +802,8 @@
           "pageUrl": "https://homepages.inf.ed.ac.uk/htang2/sigml/seminar/index.html",
           "recUrl": "https://homepages.inf.ed.ac.uk/htang2/sigml/seminar/index.html",
           "platform": "YouTube (live-streamed then recorded, ~1 hour talks)",
-          "notes": "The SIG's main recorded offering: all 21 seminars on the page (15 from Apr–Dec 2021, 6 from Jul–Nov 2025) link to a YouTube recording on organizer Hao Tang's personal channel. Talks follow the Chatham House Rule. Last seminar 14 Nov 2025; no seminar scheduled as of 3 Oct 2026. Checked 1 Nov 2026: no upcoming dated session is listed. The archive remains available; this is not evidence that the series has been discontinued.",
-          "reviewed": "2026-11-01"
+          "notes": "The seminar page links to 21 recordings on YouTube, with 15 talks from April to December 2021 and six from July to November 2025. The latest talk was on 14 November 2025. As of 2 January 2027, the page lists no upcoming session. Discussions follow the Chatham House Rule.",
+          "reviewed": "2027-01-02"
         }
       ],
       "videos": [
@@ -861,7 +864,7 @@
       ],
       "hasRec": true,
       "activeSeries": false,
-      "contentReviewed": "2026-12-28"
+      "contentReviewed": "2027-01-02"
     },
     {
       "acronym": "SLPAT",
@@ -1350,7 +1353,7 @@
       ],
       "hasRec": true,
       "activeSeries": true,
-      "contentReviewed": "2026-12-28"
+      "contentReviewed": "2027-01-02"
     },
     {
       "acronym": "SIG-SLT",
@@ -1828,16 +1831,17 @@
           "name": "IberSPEECH 2026 proceedings in the ISCA Archive",
           "type": "other",
           "cadence": null,
-          "last": "Proceedings of IberSPEECH 2026, Madrid, 18–20 Nov 2026, added to the ISCA Archive on 15 Dec 2026. DOI: 10.21437/IberSPEECH.2026.",
+          "last": "Proceedings of IberSPEECH 2026, Madrid, 18–20 Nov 2026, added to the ISCA Archive on 15 Dec 2026. DOI: 10.21437/IberSPEECH.2026. The keynote entries cover safeguards for socially interactive AI (Elisabeth André) and conversational assistance for complex manual tasks (João Magalhães).",
           "url": "https://isca-archive.org/iberspeech_2026/",
-          "reviewed": "2026-12-16"
+          "reviewed": "2027-01-02"
         },
         {
           "name": "PROPOR — International Conference on Computational Processing of Portuguese (historically SIG-IL-endorsed; the 2026 site no longer lists ISCA/SIG-IL among supporters)",
           "type": "conference",
           "cadence": "biennial",
-          "last": "PROPOR 2026 (17th edition), Salvador, Brazil, Apr 13-16 2026",
-          "url": "https://aclanthology.org/events/propor-2026/"
+          "last": "The 17th PROPOR took place in Salvador, Brazil, on 13–16 April 2026. The two proceedings volumes include work on regional variation in Brazilian Portuguese pronunciation and speech recognition for oral history interviews.",
+          "url": "https://aclanthology.org/events/propor-2026/",
+          "reviewed": "2027-01-02"
         },
         {
           "name": "Albayzin Evaluation Challenges (speech-to-text, speaker diarization, search-on-speech, Basque-Spanish bilingual S2T, wake-up-word; run within IberSPEECH)",
@@ -1873,7 +1877,7 @@
       "videos": [],
       "hasRec": false,
       "activeSeries": false,
-      "contentReviewed": "2026-12-28"
+      "contentReviewed": "2027-01-02"
     },
     {
       "acronym": "SIG-ILSP",

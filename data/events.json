@@ -790,5 +790,60 @@
     "url": "https://sites.google.com/view/hscmachime2026/program",
     "verified": true,
     "reviewed": "2027-01-01"
+  },
+  {
+    "sig": "SIG-SPSC",
+    "title": "VoicePrivacy 2027 — Interspeech paper submissions open",
+    "start": "2027-01-19",
+    "end": null,
+    "displayDate": "19 Jan 2027",
+    "details": "Teams can submit a paper for the Second VoicePrivacy Attacker Challenge through the Interspeech portal. The initial paper deadline is 9 February. Teams may use their paper as the system description submitted with their scores.",
+    "url": "https://interspeech2027.org/for_authors/submit-a-paper/",
+    "verified": true,
+    "reviewed": "2027-01-02"
+  },
+  {
+    "sig": "SIG-SPSC",
+    "title": "VoicePrivacy 2027 — Interspeech paper rebuttals",
+    "start": "2027-04-13",
+    "end": "2027-04-20",
+    "displayDate": "13–20 Apr 2027",
+    "details": "Authors of Interspeech papers on the challenge can respond to reviews from 13 to 20 April. Paper decisions are due on 2 June.",
+    "url": "https://interspeech2027.org/calls/call_for_papers/",
+    "verified": true,
+    "reviewed": "2027-01-02"
+  },
+  {
+    "sig": "SIG-SPSC",
+    "title": "VoicePrivacy 2027 — Interspeech paper decisions",
+    "start": "2027-06-02",
+    "end": null,
+    "displayDate": "2 Jun 2027",
+    "details": "Interspeech will notify authors of paper decisions. Authors of accepted papers have until 9 June to submit the final version.",
+    "url": "https://www.voiceprivacychallenge.org/attacker2027/",
+    "verified": true,
+    "reviewed": "2027-01-02"
+  },
+  {
+    "sig": "ISCA",
+    "title": "Interspeech 2027 — final list of accepted challenges",
+    "start": "2027-06-08",
+    "end": null,
+    "displayDate": "8 Jun 2027",
+    "details": "Interspeech will publish the final list of challenges in the conference programme. The VoicePrivacy organizers list separate dates for team rankings (30 April) and paper decisions (2 June).",
+    "url": "https://interspeech2027.org/calls/call_for_challenges/",
+    "verified": true,
+    "reviewed": "2027-01-02"
+  },
+  {
+    "sig": "SIG-SPSC",
+    "title": "VoicePrivacy 2027 — camera-ready Interspeech papers due",
+    "start": "2027-06-09",
+    "end": null,
+    "displayDate": "9 Jun 2027",
+    "details": "Authors of accepted challenge papers must submit the final version under the Interspeech paper deadline rules. The conference runs from 29 August to 2 September.",
+    "url": "https://interspeech2027.org/calls/call_for_papers/",
+    "verified": true,
+    "reviewed": "2027-01-02"
   }
 ]
